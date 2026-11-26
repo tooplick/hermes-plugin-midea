@@ -1,0 +1,7095 @@
+{
+ "T0x13": {
+  "centralized": [],
+  "entities": {
+   "CLIMATE": {
+    "thermostat": {
+     "current_temperature": "indoor_temperature",
+     "hvac_modes": {
+      "auto": {
+       "fan_scene": "const_temperature"
+      },
+      "off": {
+       "fan_scene": "fanmanual"
+      }
+     },
+     "max_temp": 35,
+     "min_temp": 20,
+     "power": "fan_power",
+     "target_temperature": "const_temperature_value"
+    }
+   },
+   "FAN": {
+    "fan": {
+     "power": "fan_power",
+     "preset_modes": {
+      "baby_wind": {
+       "fan_scene": "baby_wind"
+      },
+      "breathing_wind": {
+       "fan_scene": "breathing_wind"
+      },
+      "const_temperature": {
+       "fan_scene": "const_temperature"
+      },
+      "fanmanual": {
+       "fan_scene": "fanmanual"
+      },
+      "forest_wind": {
+       "fan_scene": "forest_wind"
+      },
+      "sleep_wind": {
+       "fan_scene": "sleep_wind"
+      }
+     }
+    }
+   },
+   "LIGHT": {
+    "light": {
+     "power": "led_power",
+     "preset_modes": {
+      "eating": {
+       "led_scene_light": "eating"
+      },
+      "film": {
+       "led_scene_light": "film"
+      },
+      "ledmanual": {
+       "led_scene_light": "ledmanual"
+      },
+      "night": {
+       "led_scene_light": "night"
+      },
+      "work": {
+       "led_scene_light": "work"
+      }
+     }
+    }
+   }
+  },
+  "profile": "79010863"
+ },
+ "T0x15": {
+  "centralized": [
+   "warm_target_temp",
+   "boil_target_temp",
+   "meate_select",
+   "max_work_time",
+   "warm_time_min"
+  ],
+  "entities": {
+   "BINARY_SENSOR": {
+    "islack_water": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    }
+   },
+   "SELECT": {
+    "work_mode": {
+     "options": {
+      "养生汤": {
+       "work_mode": "5",
+       "work_switch": "start"
+      },
+      "取消": {
+       "work_mode": "0",
+       "work_switch": "cancel"
+      },
+      "烧水": {
+       "work_mode": "1",
+       "work_switch": "start"
+      },
+      "花草茶": {
+       "work_mode": "4",
+       "work_switch": "start"
+      },
+      "除氯": {
+       "work_mode": "2",
+       "work_switch": "start"
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "current_temp": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0x17": {
+  "centralized": [],
+  "entities": {
+   "LIGHT": {
+    "common_light": {
+     "power": "light"
+    }
+   },
+   "SWITCH": {
+    "laundry": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "offline_voice_function": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0x21": {
+  "centralized": [
+   "run_mode",
+   "fan_speed",
+   "cooling_temp",
+   "heating_temp",
+   "extflag"
+  ],
+  "entities": {
+   "CLIMATE": {
+    "thermostat": {
+     "current_temperature": "room_temp",
+     "fan_modes": {
+      "1": {
+       "fan_speed": "1"
+      },
+      "2": {
+       "fan_speed": "2"
+      },
+      "3": {
+       "fan_speed": "3"
+      },
+      "4": {
+       "fan_speed": "4"
+      },
+      "5": {
+       "fan_speed": "5"
+      },
+      "6": {
+       "fan_speed": "6"
+      },
+      "7": {
+       "fan_speed": "7"
+      },
+      "auto": {
+       "fan_speed": "8"
+      },
+      "off": {
+       "fan_speed": "0"
+      }
+     },
+     "hvac_modes": {
+      "auto": {
+       "run_mode": "4"
+      },
+      "cool": {
+       "run_mode": "2"
+      },
+      "dry": {
+       "run_mode": "5"
+      },
+      "fan_only": {
+       "run_mode": "1"
+      },
+      "heat": {
+       "run_mode": "3"
+      },
+      "off": {
+       "run_mode": "0"
+      }
+     },
+     "max_temp": 30,
+     "min_temp": 17,
+     "power": "run_mode",
+     "preset_modes": {
+      "electric_heat": {
+       "extflag": "2"
+      },
+      "electric_heat_swing": {
+       "extflag": "6"
+      },
+      "none": {
+       "extflag": "0"
+      },
+      "swing": {
+       "extflag": "4"
+      }
+     },
+     "target_temperature": [
+      "temperature",
+      "small_temperature"
+     ]
+    }
+   },
+   "SENSOR": {
+    "cool_temp_set": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "heat_temp_set": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "room_temp": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    }
+   },
+   "SWITCH": {
+    "fan_speed_lock": {
+     "device_class": "SwitchDeviceClass.SWITCH",
+     "rationale": [
+      "0",
+      "1"
+     ]
+    },
+    "is_lock_cool": {
+     "device_class": "SwitchDeviceClass.SWITCH",
+     "rationale": [
+      "0",
+      "1"
+     ]
+    },
+    "is_lock_heat": {
+     "device_class": "SwitchDeviceClass.SWITCH",
+     "rationale": [
+      "0",
+      "1"
+     ]
+    },
+    "is_lock_rc": {
+     "device_class": "SwitchDeviceClass.SWITCH",
+     "rationale": [
+      "0",
+      "1"
+     ]
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0x24": {
+  "centralized": [
+   "temperature",
+   "fire_level",
+   "set_work_time_sec",
+   "sub_type",
+   "childLock_flag",
+   "control_mode"
+  ],
+  "entities": {
+   "SELECT": {
+    "work_switch": {
+     "options": {
+      "cancel": {
+       "work_switch": "cancel"
+      },
+      "pause": {
+       "work_switch": "pause"
+      },
+      "power_off": {
+       "work_switch": "power_off"
+      },
+      "power_on": {
+       "work_switch": "power_on"
+      },
+      "schedule": {
+       "work_switch": "schedule"
+      },
+      "work": {
+       "work_switch": "work"
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "cur_fire_level": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "cur_step": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "cur_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "total_step": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "work_status": {
+     "device_class": "SensorDeviceClass.ENUM"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0x26": {
+  "centralized": [
+   "blowing_direction",
+   "function_led_enable",
+   "smelly_trigger",
+   "subpacket_type",
+   "heating_direction",
+   "light_mode",
+   "drying_time",
+   "wifi_led_enable",
+   "mode",
+   "night_light_brightness",
+   "bath_heating_time",
+   "bath_direction",
+   "delay_enable",
+   "main_light_brightness",
+   "current_temperature",
+   "digit_led_enable",
+   "version",
+   "dehumidity_trigger",
+   "delay_time",
+   "bath_temperature",
+   "blowing_speed"
+  ],
+  "entities": {
+   "SELECT": {
+    "bath_direction": {
+     "options": {
+      "0": {
+       "bath_direction": 0
+      },
+      "135": {
+       "bath_direction": 135
+      },
+      "180": {
+       "bath_direction": 180
+      },
+      "225": {
+       "bath_direction": 225
+      },
+      "253": {
+       "bath_direction": 253
+      },
+      "45": {
+       "bath_direction": 45
+      },
+      "90": {
+       "bath_direction": 90
+      }
+     }
+    },
+    "blowing_direction": {
+     "options": {
+      "0": {
+       "blowing_direction": 0
+      },
+      "135": {
+       "blowing_direction": 135
+      },
+      "180": {
+       "blowing_direction": 180
+      },
+      "225": {
+       "blowing_direction": 225
+      },
+      "253": {
+       "blowing_direction": 253
+      },
+      "45": {
+       "blowing_direction": 45
+      },
+      "90": {
+       "blowing_direction": 90
+      }
+     }
+    },
+    "drying_direction": {
+     "options": {
+      "0": {
+       "drying_direction": 0
+      },
+      "135": {
+       "drying_direction": 135
+      },
+      "180": {
+       "drying_direction": 180
+      },
+      "225": {
+       "drying_direction": 225
+      },
+      "253": {
+       "drying_direction": 253
+      },
+      "45": {
+       "drying_direction": 45
+      },
+      "90": {
+       "drying_direction": 90
+      }
+     }
+    },
+    "heating_direction": {
+     "options": {
+      "0": {
+       "heating_direction": 0
+      },
+      "135": {
+       "heating_direction": 135
+      },
+      "180": {
+       "heating_direction": 180
+      },
+      "225": {
+       "heating_direction": 225
+      },
+      "253": {
+       "heating_direction": 253
+      },
+      "45": {
+       "heating_direction": 45
+      },
+      "90": {
+       "heating_direction": 90
+      }
+     }
+    },
+    "light_mode": {
+     "options": {
+      "close_all": {
+       "light_mode": "close_all"
+      },
+      "main_light": {
+       "light_mode": "main_light"
+      },
+      "night_light": {
+       "light_mode": "night_light"
+      }
+     }
+    },
+    "mode": {
+     "options": {
+      "bath": {
+       "mode": "bath"
+      },
+      "blowing": {
+       "mode": "blowing"
+      },
+      "close_all": {
+       "mode": "close_all"
+      },
+      "drying": {
+       "mode": "drying"
+      },
+      "drying_fast": {
+       "mode": "drying_fast"
+      },
+      "drying_safe_power": {
+       "mode": "drying_safe_power"
+      },
+      "heating": {
+       "mode": "heating"
+      },
+      "morning_ventilation": {
+       "mode": "morning_ventilation"
+      },
+      "soft_wind": {
+       "mode": "soft_wind"
+      },
+      "strong_heating": {
+       "mode": "strong_heating"
+      },
+      "ventilation": {
+       "mode": "ventilation"
+      },
+      "weak_heating": {
+       "mode": "weak_heating"
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "bath_heating_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "bath_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "blowing_speed": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "current_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "delay_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "drying_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "main_light_brightness": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "night_light_brightness": {
+     "device_class": "SensorDeviceClass.ENUM"
+    }
+   },
+   "SWITCH": {
+    "dehumidity_trigger": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "delay_enable": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "digit_led_enable": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "function_led_enable": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "smelly_trigger": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "wifi_led_enable": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0x3D": {
+  "centralized": [],
+  "entities": {
+   "SELECT": {
+    "boil_target_temp": {
+     "options": {
+      "45℃": {
+       "boil_target_temp": "45"
+      },
+      "55℃": {
+       "boil_target_temp": "55"
+      },
+      "65℃": {
+       "boil_target_temp": "65"
+      },
+      "75℃": {
+       "boil_target_temp": "75"
+      },
+      "85℃": {
+       "boil_target_temp": "85"
+      }
+     }
+    },
+    "warm_target_temp": {
+     "options": {
+      "45℃": {
+       "warm_target_temp": "45"
+      },
+      "55℃": {
+       "warm_target_temp": "55"
+      },
+      "65℃": {
+       "warm_target_temp": "65"
+      },
+      "75℃": {
+       "warm_target_temp": "75"
+      },
+      "85℃": {
+       "warm_target_temp": "85"
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "cur_temp": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    }
+   },
+   "SWITCH": {
+    "work_switch": {
+     "device_class": "SwitchDeviceClass.SWITCH",
+     "rationale": [
+      "cancel",
+      "work"
+     ]
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0x44": {
+  "centralized": [],
+  "entities": {
+   "BINARY_SENSOR": {
+    "indoor_fan_run_status": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "outdoor_compressor_operating_status": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    }
+   },
+   "CLIMATE": {
+    "thermostat": {
+     "current_temperature": "screen_temperature_sensor_value",
+     "fan_modes": {
+      "auto": {
+       "wind_speed": 102
+      },
+      "high": {
+       "wind_speed": 90
+      },
+      "low": {
+       "wind_speed": 30
+      },
+      "medium": {
+       "wind_speed": 60
+      }
+     },
+     "hvac_modes": {
+      "auto": {
+       "mode": 1,
+       "power": "on"
+      },
+      "cool": {
+       "mode": 2,
+       "power": "on"
+      },
+      "dry": {
+       "mode": 3,
+       "power": "on"
+      },
+      "fan_only": {
+       "mode": 5,
+       "power": "on"
+      },
+      "heat": {
+       "mode": 4,
+       "power": "on"
+      },
+      "off": {
+       "power": "off"
+      }
+     },
+     "max_temp": "set_temperature_upper_limit",
+     "min_temp": "set_temperature_lower_limit",
+     "power": "power",
+     "preset_modes": {
+      "boost": {
+       "strong_wind": "on"
+      },
+      "eco": {
+       "eco": "on"
+      },
+      "none": {
+       "eco": "off",
+       "strong_wind": "off"
+      }
+     },
+     "target_temperature": "temperature"
+    }
+   },
+   "SELECT": {
+    "dry_time_interval": {
+     "options": {
+      "15min": {
+       "dry_time_interval": 15
+      },
+      "30min": {
+       "dry_time_interval": 30
+      },
+      "45min": {
+       "dry_time_interval": 45
+      },
+      "60min": {
+       "dry_time_interval": 60
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "dry_remain_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "screen_humidity_sensor_value": {
+     "device_class": "SensorDeviceClass.HUMIDITY"
+    },
+    "screen_temperature_sensor_value": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    }
+   },
+   "SWITCH": {
+    "digital_display": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "eco": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "mute_voice": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "ptc": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "voice_control": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "voice_control_speaking": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0x45": {
+  "error": "no profile"
+ },
+ "T0x5D": {
+  "centralized": [
+   "power_switch",
+   "ice_making_mode",
+   "cleaning_switch",
+   "forced_deice_switch",
+   "uv_sterilization_switch"
+  ],
+  "entities": {
+   "BINARY_SENSOR": {
+    "connected": {
+     "device_class": "BinarySensorDeviceClass.CONNECTIVITY"
+    }
+   },
+   "SELECT": {
+    "ice_making_mode": {
+     "options": {
+      "big": {
+       "ice_making_mode": "big"
+      },
+      "small": {
+       "ice_making_mode": "small"
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "alarm_status_identifier": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "error_type": {
+     "device_class": "SensorDeviceClass.ENUM"
+    }
+   },
+   "SWITCH": {
+    "cleaning_switch": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "forced_deice_switch": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "power_switch": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "uv_sterilization_switch": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0x9B": {
+  "centralized": [],
+  "entities": {
+   "SENSOR": {
+    "work_status": {
+     "device_class": "SensorDeviceClass.ENUM"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0x9C": {
+  "centralized": [],
+  "entities": {
+   "SELECT": {
+    "b3_function_control": {
+     "options": {
+      "关闭": {
+       "b3_function_control": 1,
+       "b3_work_cabinet_control": 1
+      },
+      "消毒": {
+       "b3_function_control": 2,
+       "b3_work_cabinet_control": 1,
+       "b3_work_destination_time": 60
+      },
+      "烘干": {
+       "b3_function_control": 4,
+       "b3_work_cabinet_control": 1,
+       "b3_work_destination_time": 120
+      }
+     }
+    },
+    "b6_delay_gear_linkage_gear": {
+     "options": {
+      "1档": {
+       "b6_delay_gear_linkage_gear": 1,
+       "b6_setting": "delay_gear_linkage"
+      },
+      "2档": {
+       "b6_delay_gear_linkage_gear": 2,
+       "b6_setting": "delay_gear_linkage"
+      },
+      "3档": {
+       "b6_delay_gear_linkage_gear": 3,
+       "b6_setting": "delay_gear_linkage"
+      }
+     }
+    },
+    "b6_delay_time_value": {
+     "options": {
+      "10分钟": {
+       "b6_delay_time": "on",
+       "b6_delay_time_value": 10,
+       "b6_setting": "delay_time"
+      },
+      "1分钟": {
+       "b6_delay_time": "on",
+       "b6_delay_time_value": 1,
+       "b6_setting": "delay_time"
+      },
+      "2分钟": {
+       "b6_delay_time": "on",
+       "b6_delay_time_value": 2,
+       "b6_setting": "delay_time"
+      },
+      "3分钟": {
+       "b6_delay_time": "on",
+       "b6_delay_time_value": 3,
+       "b6_setting": "delay_time"
+      },
+      "4分钟": {
+       "b6_delay_time": "on",
+       "b6_delay_time_value": 4,
+       "b6_setting": "delay_time"
+      },
+      "5分钟": {
+       "b6_delay_time": "on",
+       "b6_delay_time_value": 5,
+       "b6_setting": "delay_time"
+      },
+      "6分钟": {
+       "b6_delay_time": "on",
+       "b6_delay_time_value": 6,
+       "b6_setting": "delay_time"
+      },
+      "7分钟": {
+       "b6_delay_time": "on",
+       "b6_delay_time_value": 7,
+       "b6_setting": "delay_time"
+      },
+      "8分钟": {
+       "b6_delay_time": "on",
+       "b6_delay_time_value": 8,
+       "b6_setting": "delay_time"
+      },
+      "9分钟": {
+       "b6_delay_time": "on",
+       "b6_delay_time_value": 9,
+       "b6_setting": "delay_time"
+      },
+      "关": {
+       "b6_delay_time": "off",
+       "b6_setting": "delay_time"
+      }
+     }
+    },
+    "b6_gear": {
+     "options": {
+      "中": {
+       "b6_gear": "2"
+      },
+      "低": {
+       "b6_gear": "1"
+      },
+      "关": {
+       "b6_gear": "0"
+      },
+      "爆炒": {
+       "b6_gear": "4"
+      },
+      "高": {
+       "b6_gear": "3"
+      }
+     }
+    },
+    "b6_lock": {
+     "options": {
+      "关": {
+       "b6_lock": "off",
+       "b6_setting": "lock"
+      },
+      "开": {
+       "b6_lock": "on",
+       "b6_setting": "lock"
+      }
+     }
+    },
+    "b6_power_on_light": {
+     "options": {
+      "关": {
+       "b6_power_on_light": "off",
+       "b6_setting": "power_on_light"
+      },
+      "开": {
+       "b6_power_on_light": "on",
+       "b6_setting": "power_on_light"
+      }
+     }
+    },
+    "b6_smoke_stove_linkage_gear": {
+     "options": {
+      "1档": {
+       "b6_setting": "smoke_stove_linkage",
+       "b6_smoke_stove_linkage_gear": 1
+      },
+      "2档": {
+       "b6_setting": "smoke_stove_linkage",
+       "b6_smoke_stove_linkage_gear": 2
+      },
+      "3档": {
+       "b6_setting": "smoke_stove_linkage",
+       "b6_smoke_stove_linkage_gear": 3
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "b3_upstair_status": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "b6_wind_pressure": {
+     "device_class": "SensorDeviceClass.PRESSURE"
+    },
+    "b7_left_gear": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "b7_left_status": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "b7_right_gear": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "b7_right_status": {
+     "device_class": "SensorDeviceClass.ENUM"
+    }
+   },
+   "SWITCH": {
+    "b6_light": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "total_lock": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "total_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xA1": {
+  "centralized": [],
+  "entities": {
+   "BINARY_SENSOR": {
+    "filter_value": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "tank_status": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM",
+     "rationale": [
+      0,
+      100
+     ]
+    }
+   },
+   "BUTTON": {
+    "reset_filter": {
+     "type": "scalar"
+    }
+   },
+   "HUMIDIFIER": {
+    "dehumidifier": {
+     "device_class": "HumidifierDeviceClass.DEHUMIDIFIER",
+     "power": "power"
+    }
+   },
+   "SELECT": {
+    "power_off_time": {
+     "options": {
+      "1020": {
+       "power_off_time_value": 1020,
+       "power_off_timer": "on"
+      },
+      "1080": {
+       "power_off_time_value": 1080,
+       "power_off_timer": "on"
+      },
+      "1140": {
+       "power_off_time_value": 1140,
+       "power_off_timer": "on"
+      },
+      "120": {
+       "power_off_time_value": 120,
+       "power_off_timer": "on"
+      },
+      "1200": {
+       "power_off_time_value": 1200,
+       "power_off_timer": "on"
+      },
+      "1260": {
+       "power_off_time_value": 1260,
+       "power_off_timer": "on"
+      },
+      "1320": {
+       "power_off_time_value": 1320,
+       "power_off_timer": "on"
+      },
+      "1380": {
+       "power_off_time_value": 1380,
+       "power_off_timer": "on"
+      },
+      "1440": {
+       "power_off_time_value": 1440,
+       "power_off_timer": "on"
+      },
+      "15": {
+       "power_off_time_value": 15,
+       "power_off_timer": "on"
+      },
+      "150": {
+       "power_off_time_value": 150,
+       "power_off_timer": "on"
+      },
+      "180": {
+       "power_off_time_value": 180,
+       "power_off_timer": "on"
+      },
+      "210": {
+       "power_off_time_value": 210,
+       "power_off_timer": "on"
+      },
+      "240": {
+       "power_off_time_value": 240,
+       "power_off_timer": "on"
+      },
+      "270": {
+       "power_off_time_value": 270,
+       "power_off_timer": "on"
+      },
+      "30": {
+       "power_off_time_value": 30,
+       "power_off_timer": "on"
+      },
+      "300": {
+       "power_off_time_value": 300,
+       "power_off_timer": "on"
+      },
+      "330": {
+       "power_off_time_value": 330,
+       "power_off_timer": "on"
+      },
+      "360": {
+       "power_off_time_value": 360,
+       "power_off_timer": "on"
+      },
+      "390": {
+       "power_off_time_value": 390,
+       "power_off_timer": "on"
+      },
+      "420": {
+       "power_off_time_value": 420,
+       "power_off_timer": "on"
+      },
+      "45": {
+       "power_off_time_value": 45,
+       "power_off_timer": "on"
+      },
+      "450": {
+       "power_off_time_value": 450,
+       "power_off_timer": "on"
+      },
+      "480": {
+       "power_off_time_value": 480,
+       "power_off_timer": "on"
+      },
+      "510": {
+       "power_off_time_value": 510,
+       "power_off_timer": "on"
+      },
+      "540": {
+       "power_off_time_value": 540,
+       "power_off_timer": "on"
+      },
+      "570": {
+       "power_off_time_value": 570,
+       "power_off_timer": "on"
+      },
+      "60": {
+       "power_off_time_value": 60,
+       "power_off_timer": "on"
+      },
+      "600": {
+       "power_off_time_value": 600,
+       "power_off_timer": "on"
+      },
+      "660": {
+       "power_off_time_value": 660,
+       "power_off_timer": "on"
+      },
+      "720": {
+       "power_off_time_value": 720,
+       "power_off_timer": "on"
+      },
+      "780": {
+       "power_off_time_value": 780,
+       "power_off_timer": "on"
+      },
+      "840": {
+       "power_off_time_value": 840,
+       "power_off_timer": "on"
+      },
+      "90": {
+       "power_off_time_value": 90,
+       "power_off_timer": "on"
+      },
+      "900": {
+       "power_off_time_value": 900,
+       "power_off_timer": "on"
+      },
+      "960": {
+       "power_off_time_value": 960,
+       "power_off_timer": "on"
+      },
+      "off": {
+       "power_off_timer": "off"
+      }
+     }
+    },
+    "power_on_time": {
+     "options": {
+      "1020": {
+       "power_on_time_value": 1020,
+       "power_on_timer": "on"
+      },
+      "1080": {
+       "power_on_time_value": 1080,
+       "power_on_timer": "on"
+      },
+      "1140": {
+       "power_on_time_value": 1140,
+       "power_on_timer": "on"
+      },
+      "120": {
+       "power_on_time_value": 120,
+       "power_on_timer": "on"
+      },
+      "1200": {
+       "power_on_time_value": 1200,
+       "power_on_timer": "on"
+      },
+      "1260": {
+       "power_on_time_value": 1260,
+       "power_on_timer": "on"
+      },
+      "1320": {
+       "power_on_time_value": 1320,
+       "power_on_timer": "on"
+      },
+      "1380": {
+       "power_on_time_value": 1380,
+       "power_on_timer": "on"
+      },
+      "1440": {
+       "power_on_time_value": 1440,
+       "power_on_timer": "on"
+      },
+      "15": {
+       "power_on_time_value": 15,
+       "power_on_timer": "on"
+      },
+      "150": {
+       "power_on_time_value": 150,
+       "power_on_timer": "on"
+      },
+      "180": {
+       "power_on_time_value": 180,
+       "power_on_timer": "on"
+      },
+      "210": {
+       "power_on_time_value": 210,
+       "power_on_timer": "on"
+      },
+      "240": {
+       "power_on_time_value": 240,
+       "power_on_timer": "on"
+      },
+      "270": {
+       "power_on_time_value": 270,
+       "power_on_timer": "on"
+      },
+      "30": {
+       "power_on_time_value": 30,
+       "power_on_timer": "on"
+      },
+      "300": {
+       "power_on_time_value": 300,
+       "power_on_timer": "on"
+      },
+      "330": {
+       "power_on_time_value": 330,
+       "power_on_timer": "on"
+      },
+      "360": {
+       "power_on_time_value": 360,
+       "power_on_timer": "on"
+      },
+      "390": {
+       "power_on_time_value": 390,
+       "power_on_timer": "on"
+      },
+      "420": {
+       "power_on_time_value": 420,
+       "power_on_timer": "on"
+      },
+      "45": {
+       "power_on_time_value": 45,
+       "power_on_timer": "on"
+      },
+      "450": {
+       "power_on_time_value": 450,
+       "power_on_timer": "on"
+      },
+      "480": {
+       "power_on_time_value": 480,
+       "power_on_timer": "on"
+      },
+      "510": {
+       "power_on_time_value": 510,
+       "power_on_timer": "on"
+      },
+      "540": {
+       "power_on_time_value": 540,
+       "power_on_timer": "on"
+      },
+      "570": {
+       "power_on_time_value": 570,
+       "power_on_timer": "on"
+      },
+      "60": {
+       "power_on_time_value": 60,
+       "power_on_timer": "on"
+      },
+      "600": {
+       "power_on_time_value": 600,
+       "power_on_timer": "on"
+      },
+      "660": {
+       "power_on_time_value": 660,
+       "power_on_timer": "on"
+      },
+      "720": {
+       "power_on_time_value": 720,
+       "power_on_timer": "on"
+      },
+      "780": {
+       "power_on_time_value": 780,
+       "power_on_timer": "on"
+      },
+      "840": {
+       "power_on_time_value": 840,
+       "power_on_timer": "on"
+      },
+      "90": {
+       "power_on_time_value": 90,
+       "power_on_timer": "on"
+      },
+      "900": {
+       "power_on_time_value": 900,
+       "power_on_timer": "on"
+      },
+      "960": {
+       "power_on_time_value": 960,
+       "power_on_timer": "on"
+      },
+      "off": {
+       "power_on_timer": "off"
+      }
+     }
+    },
+    "wind_speed": {
+     "options": {
+      "comfort": {
+       "wind_speed": 60
+      },
+      "high": {
+       "wind_speed": 80
+      },
+      "low": {
+       "wind_speed": 40
+      },
+      "silent": {
+       "wind_speed": 20
+      },
+      "strong": {
+       "wind_speed": 100
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "cur_humidity": {
+     "device_class": "SensorDeviceClass.HUMIDITY"
+    },
+    "error_code": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "tank_status": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "water_full_level": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "water_full_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    }
+   },
+   "SWITCH": {
+    "anion": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "light": {
+     "device_class": "SwitchDeviceClass.SWITCH",
+     "rationale": [
+      0,
+      1
+     ]
+    },
+    "power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "purifier": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "self_clean": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "sound": {
+     "device_class": "SwitchDeviceClass.SWITCH",
+     "rationale": [
+      0,
+      1
+     ]
+    },
+    "water_pump": {
+     "device_class": "SwitchDeviceClass.SWITCH",
+     "rationale": [
+      0,
+      1
+     ]
+    },
+    "wind_swing_ud": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xAC": {
+  "centralized": [],
+  "entities": {
+   "CLIMATE": {
+    "thermostat": {
+     "current_temperature": "indoor_temperature",
+     "fan_modes": {
+      "auto": {
+       "wind_speed": 102
+      },
+      "full": {
+       "wind_speed": 100
+      },
+      "high": {
+       "wind_speed": 80
+      },
+      "low": {
+       "wind_speed": 40
+      },
+      "medium": {
+       "wind_speed": 60
+      },
+      "silent": {
+       "wind_speed": 20
+      }
+     },
+     "hvac_modes": {
+      "auto": {
+       "mode": "auto",
+       "power": "on"
+      },
+      "cool": {
+       "mode": "cool",
+       "power": "on"
+      },
+      "dry": {
+       "mode": "dry",
+       "power": "on"
+      },
+      "fan_only": {
+       "mode": "fan",
+       "power": "on"
+      },
+      "heat": {
+       "mode": "heat",
+       "power": "on"
+      },
+      "off": {
+       "power": "off"
+      }
+     },
+     "max_temp": 30,
+     "min_temp": 17,
+     "power": "power",
+     "preset_modes": {
+      "boost": {
+       "strong_wind": "on"
+      },
+      "comfort": {
+       "comfort_power_save": "on"
+      },
+      "eco": {
+       "cool_power_saving": 1,
+       "eco": "on"
+      },
+      "none": {
+       "comfort_power_save": "off",
+       "cool_power_saving": 0,
+       "eco": "off",
+       "strong_wind": "off"
+      }
+     },
+     "swing_modes": {
+      "both": {
+       "wind_swing_lr": "on",
+       "wind_swing_ud": "on"
+      },
+      "horizontal": {
+       "wind_swing_lr": "on",
+       "wind_swing_ud": "off"
+      },
+      "off": {
+       "wind_swing_lr": "off",
+       "wind_swing_ud": "off"
+      },
+      "vertical": {
+       "wind_swing_lr": "off",
+       "wind_swing_ud": "on"
+      }
+     },
+     "target_temperature": [
+      "temperature",
+      "small_temperature"
+     ]
+    }
+   },
+   "FAN": {
+    "fan": {
+     "power": "new_wind_machine",
+     "preset_modes": {
+      "auto": {
+       "fresh_air_mode": 4,
+       "wind_strength": 0
+      },
+      "heat_exchange": {
+       "fresh_air_mode": 1,
+       "wind_strength": 0
+      },
+      "innercycle": {
+       "fresh_air_mode": 5,
+       "wind_strength": 0
+      },
+      "rough_in": {
+       "fresh_air_mode": 2,
+       "wind_strength": 1
+      },
+      "rough_out": {
+       "fresh_air_mode": 3,
+       "wind_strength": 1
+      },
+      "smooth_in": {
+       "fresh_air_mode": 2,
+       "wind_strength": 0
+      },
+      "smooth_out": {
+       "fresh_air_mode": 3,
+       "wind_strength": 0
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "indoor_humidity": {
+     "device_class": "SensorDeviceClass.HUMIDITY"
+    },
+    "indoor_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "mode": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "real_time_power_value": {
+     "device_class": "SensorDeviceClass.POWER"
+    }
+   },
+   "SWITCH": {
+    "aux_heat": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "dry": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "follow_body_sense": {
+     "command": {
+      "follow_body_sense_enable": 1
+     },
+     "device_class": "SwitchDeviceClass.SWITCH",
+     "rationale": [
+      "off",
+      "on"
+     ]
+    },
+    "fresh_air_remove_odor": {
+     "device_class": "SwitchDeviceClass.SWITCH",
+     "rationale": [
+      0,
+      1
+     ]
+    },
+    "prevent_straight_wind": {
+     "device_class": "SwitchDeviceClass.SWITCH",
+     "rationale": [
+      0,
+      1
+     ]
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xB0": {
+  "centralized": [
+   "work_mode",
+   "fire_power",
+   "pre_heat",
+   "temperature",
+   "work_hour",
+   "work_minute",
+   "work_second",
+   "weight"
+  ],
+  "entities": {
+   "BINARY_SENSOR": {
+    "door_open": {
+     "device_class": "BinarySensorDeviceClass.OPENING"
+    }
+   },
+   "SELECT": {
+    "fire_power": {
+     "options": {
+      "10": {
+       "fire_power": "low_power"
+      },
+      "100": {
+       "fire_power": "high_power"
+      },
+      "30": {
+       "fire_power": "medium_low_power"
+      },
+      "50": {
+       "fire_power": "medium_power"
+      },
+      "80": {
+       "fire_power": "medium_high_power"
+      },
+      "none": {
+       "fire_power": "ff"
+      }
+     }
+    },
+    "pre_heat": {
+     "options": {
+      "off": {
+       "pre_heat": "off"
+      },
+      "on": {
+       "pre_heat": "on"
+      }
+     }
+    },
+    "work_mode": {
+     "options": {
+      "double_tube_1": {
+       "work_mode": "double_tube_1"
+      },
+      "double_tube_hot_wind_tube_fan_1": {
+       "work_mode": "double_tube_hot_wind_tube_fan_1"
+      },
+      "fast_unfreeze": {
+       "cloudmenuid": "217",
+       "work_mode": "auto_menu"
+      },
+      "microwave_1": {
+       "work_mode": "microwave_1"
+      },
+      "none": {
+       "work_mode": "ff"
+      },
+      "pause": {
+       "work_status": "pause"
+      },
+      "steam_double_tube_1": {
+       "work_mode": "steam_double_tube_1"
+      },
+      "steam_double_tube_fan_1": {
+       "work_mode": "steam_double_tube_fan_1"
+      },
+      "stop": {
+       "work_status": "standby"
+      },
+      "warm": {
+       "cloudmenuid": "998",
+       "work_mode": "auto_menu"
+      },
+      "work": {
+       "work_status": "work"
+      },
+      "zymosis": {
+       "cloudmenuid": "997",
+       "work_mode": "auto_menu"
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "cur_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "error_code": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "fire_power": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "work_mode": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "work_status": {
+     "device_class": "SensorDeviceClass.ENUM"
+    }
+   }
+  },
+  "profile": "default_microwave_oven"
+ },
+ "T0xB2": {
+  "centralized": [
+   "work_status",
+   "work_mode",
+   "lock",
+   "furnace_light",
+   "dissipate_heat",
+   "pre_heat",
+   "door_open",
+   "lack_water"
+  ],
+  "entities": {
+   "BINARY_SENSOR": {
+    "change_water": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "clean_scale": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "clean_sink_ponding": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "dissipate_heat": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "door_open": {
+     "device_class": "BinarySensorDeviceClass.DOOR"
+    },
+    "execute": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "flip_side": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "furnace_light": {
+     "device_class": "BinarySensorDeviceClass.LIGHT"
+    },
+    "high_temperature_work": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "lack_box": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "lack_water": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "lock": {
+     "device_class": "BinarySensorDeviceClass.LOCK"
+    },
+    "pre_heat": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "ramadan": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "reaction": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    }
+   },
+   "SELECT": {
+    "work_mode": {
+     "options": {
+      "bake": {
+       "work_mode": "4"
+      },
+      "clean": {
+       "work_mode": "14"
+      },
+      "cook": {
+       "work_mode": "2"
+      },
+      "custom": {
+       "work_mode": "ff"
+      },
+      "defrost": {
+       "work_mode": "12"
+      },
+      "ferment": {
+       "work_mode": "11"
+      },
+      "fry": {
+       "work_mode": "3"
+      },
+      "keep_warm": {
+       "work_mode": "13"
+      },
+      "off": {
+       "work_mode": "0"
+      },
+      "porridge": {
+       "work_mode": "9"
+      },
+      "rice": {
+       "work_mode": "8"
+      },
+      "roast": {
+       "work_mode": "5"
+      },
+      "soup": {
+       "work_mode": "7"
+      },
+      "steam": {
+       "work_mode": "1"
+      },
+      "stew": {
+       "work_mode": "6"
+      },
+      "yogurt": {
+       "work_mode": "10"
+      }
+     }
+    },
+    "work_status": {
+     "options": {
+      "error": {
+       "work_status": "error"
+      },
+      "finish": {
+       "work_status": "finish"
+      },
+      "pause": {
+       "work_status": "pause"
+      },
+      "standby": {
+       "work_status": "standby"
+      },
+      "working": {
+       "work_status": "working"
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "cbs_version": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "cloudmenuid": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "cur_temperature_above": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "cur_temperature_underside": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "error_code": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "hour_set": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "minute_set": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "ota": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "people_number": {
+     "device_class": "SensorDeviceClass.DATA_RATE"
+    },
+    "second_set": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "steam_quantity": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "stepnum": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "totalstep": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "version": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "weight": {
+     "device_class": "SensorDeviceClass.WEIGHT"
+    },
+    "work_hour": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "work_minute": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "work_second": {
+     "device_class": "SensorDeviceClass.DURATION"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xB3": {
+  "centralized": [
+   "upstair_work_status",
+   "downstair_work_status",
+   "middlestair_work_status",
+   "upstair_mode",
+   "downstair_mode",
+   "middlestair_mode",
+   "upstair_temp",
+   "downstair_temp",
+   "middlestair_temp"
+  ],
+  "entities": {
+   "BINARY_SENSOR": {
+    "door_downstair": {
+     "device_class": "BinarySensorDeviceClass.DOOR"
+    },
+    "door_middlestair": {
+     "device_class": "BinarySensorDeviceClass.DOOR"
+    },
+    "door_upstair": {
+     "device_class": "BinarySensorDeviceClass.DOOR"
+    },
+    "downstair_iscooling": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "downstair_ispreheat": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "is_error": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "lock": {
+     "device_class": "BinarySensorDeviceClass.LOCK"
+    },
+    "middlestair_iscooling": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "middlestair_ispreheat": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "upstair_iscooling": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "upstair_ispreheat": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "uv_disinfect": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    }
+   },
+   "SELECT": {
+    "downstair_mode": {
+     "options": {
+      "bake": {
+       "downstair_mode": "1"
+      },
+      "convection": {
+       "downstair_mode": "4"
+      },
+      "defrost": {
+       "downstair_mode": "5"
+      },
+      "grill": {
+       "downstair_mode": "3"
+      },
+      "off": {
+       "downstair_mode": "0"
+      },
+      "roast": {
+       "downstair_mode": "2"
+      }
+     }
+    },
+    "downstair_work_status": {
+     "options": {
+      "error": {
+       "downstair_work_status": "error"
+      },
+      "finish": {
+       "downstair_work_status": "finish"
+      },
+      "pause": {
+       "downstair_work_status": "pause"
+      },
+      "power_off": {
+       "downstair_work_status": "power_off"
+      },
+      "power_on": {
+       "downstair_work_status": "power_on"
+      },
+      "working": {
+       "downstair_work_status": "working"
+      }
+     }
+    },
+    "middlestair_mode": {
+     "options": {
+      "bake": {
+       "middlestair_mode": "1"
+      },
+      "convection": {
+       "middlestair_mode": "4"
+      },
+      "defrost": {
+       "middlestair_mode": "5"
+      },
+      "grill": {
+       "middlestair_mode": "3"
+      },
+      "off": {
+       "middlestair_mode": "0"
+      },
+      "roast": {
+       "middlestair_mode": "2"
+      }
+     }
+    },
+    "middlestair_work_status": {
+     "options": {
+      "error": {
+       "middlestair_work_status": "error"
+      },
+      "finish": {
+       "middlestair_work_status": "finish"
+      },
+      "pause": {
+       "middlestair_work_status": "pause"
+      },
+      "power_off": {
+       "middlestair_work_status": "power_off"
+      },
+      "power_on": {
+       "middlestair_work_status": "power_on"
+      },
+      "working": {
+       "middlestair_work_status": "working"
+      }
+     }
+    },
+    "upstair_mode": {
+     "options": {
+      "bake": {
+       "upstair_mode": "1"
+      },
+      "convection": {
+       "upstair_mode": "4"
+      },
+      "defrost": {
+       "upstair_mode": "5"
+      },
+      "grill": {
+       "upstair_mode": "3"
+      },
+      "off": {
+       "upstair_mode": "0"
+      },
+      "roast": {
+       "upstair_mode": "2"
+      }
+     }
+    },
+    "upstair_work_status": {
+     "options": {
+      "error": {
+       "upstair_work_status": "error"
+      },
+      "finish": {
+       "upstair_work_status": "finish"
+      },
+      "pause": {
+       "upstair_work_status": "pause"
+      },
+      "power_off": {
+       "upstair_work_status": "power_off"
+      },
+      "power_on": {
+       "upstair_work_status": "power_on"
+      },
+      "working": {
+       "upstair_work_status": "working"
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "downstair_hour": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "downstair_min": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "downstair_sec": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "downstair_temp": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "middlestair_hour": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "middlestair_min": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "middlestair_sec": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "middlestair_temp": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "order_hour": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "order_min": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "order_sec": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "upstair_hour": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "upstair_min": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "upstair_sec": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "upstair_temp": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xB6": {
+  "centralized": [
+   "lightness"
+  ],
+  "entities": {
+   "BUTTON": {
+    "left_stove_off": {
+     "command": {
+      "b7_function_control": 1,
+      "b7_work_burner_control": 1,
+      "electronic_control_version": 2,
+      "type": "b7"
+     }
+    },
+    "middle_stove_off": {
+     "command": {
+      "b7_function_control": 1,
+      "b7_work_burner_control": 3,
+      "electronic_control_version": 2,
+      "type": "b7"
+     }
+    },
+    "right_stove_off": {
+     "command": {
+      "b7_function_control": 1,
+      "b7_work_burner_control": 2,
+      "electronic_control_version": 2,
+      "type": "b7"
+     }
+    }
+   },
+   "NUMBER": {
+    "lightness": {
+     "command": {
+      "b6_action": "setting",
+      "electronic_control_version": 2,
+      "lightness": "{value}",
+      "setting": "light",
+      "type": "b6"
+     }
+    }
+   },
+   "SELECT": {
+    "gear": {
+     "options": {
+      "extreme": {
+       "gear": 4
+      },
+      "high": {
+       "gear": 3
+      },
+      "low": {
+       "gear": 1
+      },
+      "medium": {
+       "gear": 2
+      },
+      "off": {
+       "gear": 0
+      }
+     }
+    },
+    "gesture": {
+     "command": {
+      "b6_action": "setting",
+      "electronic_control_version": 2,
+      "setting": "gesture",
+      "type": "b6"
+     },
+     "options": {
+      "off": {
+       "gesture": "off"
+      },
+      "on": {
+       "gesture": "on"
+      }
+     }
+    },
+    "gesture_sensitivity_value": {
+     "command": {
+      "b6_action": "setting",
+      "electronic_control_version": 2,
+      "setting": "gesture",
+      "type": "b6"
+     },
+     "options": {
+      "high": {
+       "gesture_sensitivity_value": 3
+      },
+      "low": {
+       "gesture_sensitivity_value": 1
+      },
+      "medium": {
+       "gesture_sensitivity_value": 2
+      }
+     }
+    },
+    "gesture_value": {
+     "command": {
+      "b6_action": "setting",
+      "electronic_control_version": 2,
+      "setting": "gesture",
+      "type": "b6"
+     },
+     "options": {
+      "adjust_speed": {
+       "gesture_value": 2
+      },
+      "light_toggle": {
+       "gesture_value": 3
+      },
+      "power_and_speed": {
+       "gesture_value": 4
+      },
+      "power_toggle": {
+       "gesture_value": 1
+      }
+     }
+    },
+    "inverter": {
+     "command": {
+      "b6_action": "control",
+      "electronic_control_version": 2,
+      "type": "b6"
+     },
+     "options": {
+      "off": {
+       "inverter": "off"
+      },
+      "on": {
+       "inverter": "on"
+      }
+     }
+    },
+    "light": {
+     "command": {
+      "b6_action": "setting",
+      "electronic_control_version": 2,
+      "setting": "light",
+      "type": "b6"
+     },
+     "options": {
+      "off": {
+       "light": "off"
+      },
+      "on": {
+       "light": "on"
+      }
+     }
+    },
+    "wind_pressure": {
+     "options": {
+      "extreme": {
+       "wind_pressure": "4"
+      },
+      "high": {
+       "wind_pressure": "3"
+      },
+      "low": {
+       "wind_pressure": "1"
+      },
+      "medium": {
+       "wind_pressure": "2"
+      },
+      "off": {
+       "wind_pressure": "0"
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "b7_left_status": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "b7_right_status": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "b7_vbattery": {
+     "device_class": "SensorDeviceClass.VOLTAGE"
+    },
+    "total_energy_consumption": {
+     "device_class": "SensorDeviceClass.ENERGY"
+    },
+    "total_working_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "wind_pressure": {
+     "device_class": "SensorDeviceClass.PRESSURE"
+    }
+   },
+   "SWITCH": {
+    "light": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "wisdom_wind": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xB7": {
+  "centralized": [
+   "left_power",
+   "left_recipe_current_step_action",
+   "left_recipe_id",
+   "left_dry_fire_protection",
+   "left_recipe_rest_time",
+   "left_gear",
+   "left_current_temperature",
+   "lock",
+   "left_status",
+   "eq_recipe_action",
+   "left_lock",
+   "gas_leakage_code",
+   "left_work_time",
+   "left_recipe_current_step",
+   "left_recipe_target_steps",
+   "version",
+   "left_recipe_target_time",
+   "is_error",
+   "left_cookmode",
+   "light_lampblack_mode",
+   "error_type"
+  ],
+  "entities": {
+   "BINARY_SENSOR": {
+    "is_error": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    }
+   },
+   "LOCK": {
+    "lock": {
+     "rationale": [
+      "0",
+      "1"
+     ]
+    }
+   },
+   "SELECT": {
+    "left_cookmode": {
+     "options": {
+      "cloud_recipe": {
+       "left_cookmode": "cloud_recipe"
+      },
+      "default": {
+       "left_cookmode": "default"
+      },
+      "keep_temperature": {
+       "left_cookmode": "keep_temperature"
+      },
+      "local_recipe": {
+       "left_cookmode": "local_recipe"
+      },
+      "order": {
+       "left_cookmode": "order"
+      },
+      "order_keep_temperature": {
+       "left_cookmode": "order_keep_temperature"
+      }
+     }
+    },
+    "left_gear": {
+     "options": {
+      "0": {
+       "left_gear": 0
+      },
+      "1": {
+       "left_gear": 1
+      },
+      "2": {
+       "left_gear": 2
+      },
+      "3": {
+       "left_gear": 3
+      },
+      "4": {
+       "left_gear": 4
+      },
+      "5": {
+       "left_gear": 5
+      },
+      "6": {
+       "left_gear": 6
+      },
+      "7": {
+       "left_gear": 7
+      },
+      "8": {
+       "left_gear": 8
+      },
+      "9": {
+       "left_gear": 9
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "eq_recipe_action": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "error_type": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "gas_leakage_code": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "left_current_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "left_recipe_current_step": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "left_recipe_current_step_action": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "left_recipe_id": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "left_recipe_rest_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "left_recipe_target_steps": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "left_recipe_target_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "left_status": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "left_work_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    }
+   },
+   "SWITCH": {
+    "left_dry_fire_protection": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "left_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "light_lampblack_mode": {
+     "device_class": "SwitchDeviceClass.SWITCH",
+     "rationale": [
+      0,
+      1
+     ]
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xB8": {
+  "centralized": [],
+  "entities": {
+   "BINARY_SENSOR": {
+    "have_reserve_task": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "set_status": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    }
+   },
+   "BUTTON": {
+    "find": {
+     "command": {
+      "query_type": "find"
+     }
+    }
+   },
+   "NUMBER": {
+    "voice_level": {
+     "command": {
+      "voice_level": "{value}",
+      "work_status": "voice"
+     }
+    }
+   },
+   "SELECT": {
+    "fan_setting": {
+     "command": {
+      "work_status": "switch"
+     },
+     "options": {
+      "high": {
+       "fan_level": "high"
+      },
+      "low": {
+       "fan_level": "low"
+      },
+      "normal": {
+       "fan_level": "normal"
+      },
+      "off": {
+       "fan_level": "off"
+      },
+      "soft": {
+       "fan_level": "soft"
+      },
+      "super": {
+       "fan_level": "super"
+      }
+     }
+    },
+    "set_status": {
+     "command": {
+      "work_status": "disturb"
+     },
+     "options": {
+      "off": {
+       "disturb_switch": "off"
+      },
+      "on": {
+       "disturb_end_time": "00:00",
+       "disturb_start_time": "00:00",
+       "disturb_switch": "on"
+      }
+     }
+    },
+    "speed": {
+     "command": {
+      "work_status": "switch"
+     },
+     "options": {
+      "high": {
+       "speed": "high"
+      },
+      "low": {
+       "speed": "low"
+      }
+     }
+    },
+    "sweep_mop_mode": {
+     "options": {
+      "mop": {
+       "sweep_mop_mode": "mop"
+      },
+      "sweep": {
+       "sweep_mop_mode": "sweep"
+      },
+      "sweep_and_mop": {
+       "sweep_mop_mode": "sweep_and_mop"
+      },
+      "sweep_then_mop": {
+       "sweep_mop_mode": "sweep_then_mop"
+      }
+     }
+    },
+    "water_level": {
+     "command": {
+      "work_status": "switch"
+     },
+     "options": {
+      "dry": {
+       "water_level": "off"
+      },
+      "high": {
+       "water_level": "high"
+      },
+      "low": {
+       "water_level": "low"
+      },
+      "normal": {
+       "water_level": "normal"
+      }
+     }
+    },
+    "water_tank_setting": {
+     "options": {
+      "high": {
+       "level": "high"
+      },
+      "low": {
+       "level": "low"
+      },
+      "normal": {
+       "level": "normal"
+      }
+     }
+    },
+    "work_mode": {
+     "command": {
+      "work_status": "work"
+     },
+     "options": {
+      "arc": {
+       "work_mode": "arc"
+      },
+      "area": {
+       "work_mode": "area"
+      },
+      "auto": {
+       "work_mode": "auto"
+      },
+      "bed": {
+       "work_mode": "bed"
+      },
+      "edge": {
+       "work_mode": "edge"
+      },
+      "emphases": {
+       "work_mode": "emphases"
+      },
+      "error": {
+       "work_mode": "error"
+      },
+      "mop": {
+       "work_mode": "mop"
+      },
+      "none": {
+       "work_mode": "none"
+      },
+      "path": {
+       "work_mode": "path"
+      },
+      "random": {
+       "work_mode": "random"
+      },
+      "screw": {
+       "work_mode": "screw"
+      },
+      "sweep": {
+       "work_mode": "sweep"
+      },
+      "sweep_and_mop": {
+       "work_mode": "sweep_and_mop"
+      },
+      "sweep_then_mop": {
+       "work_mode": "sweep_then_mop"
+      },
+      "wide_screw": {
+       "work_mode": "wide_screw"
+      },
+      "zone_index": {
+       "work_mode": "zone_index"
+      },
+      "zone_rect": {
+       "work_mode": "zone_rect"
+      }
+     }
+    },
+    "work_status": {
+     "options": {
+      "auto_clean": {
+       "work_status": "auto_clean"
+      },
+      "auto_clean_continue": {
+       "work_status": "auto_clean_continue"
+      },
+      "auto_clean_pause": {
+       "work_status": "auto_clean_pause"
+      },
+      "charge": {
+       "work_status": "charge"
+      },
+      "charge_continue": {
+       "work_status": "charge_continue"
+      },
+      "charge_pause": {
+       "work_status": "charge_pause"
+      },
+      "dry_mop_off": {
+       "switch": "off",
+       "work_status": "dry_mop"
+      },
+      "dry_mop_on": {
+       "switch": "on",
+       "work_status": "dry_mop"
+      },
+      "mop_clean": {
+       "mop_clean_setting": {
+        "clean_level": "normal",
+        "mode_type": "common"
+       }
+      },
+      "pause": {
+       "work_status": "pause"
+      },
+      "stop": {
+       "work_status": "stop"
+      },
+      "video_cruise_pause": {
+       "work_status": "video_cruise_pause"
+      },
+      "video_cruise_start": {
+       "work_status": "video_cruise_start"
+      },
+      "work": {
+       "work_status": "work"
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "area": {
+     "device_class": "SensorDeviceClass.AREA"
+    },
+    "battery_percent": {
+     "device_class": "SensorDeviceClass.BATTERY"
+    },
+    "dust_count": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "error_desc": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "mop": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "move_direction": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "planner_status": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "sub_work_status": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "sweep_mop_mode": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "sweep_then_mop_mode_progress": {
+     "device_class": "SensorDeviceClass.BATTERY"
+    },
+    "switch_status": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "water_station_status": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "work_status": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "work_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    }
+   },
+   "SWITCH": {
+    "carpet_switch": {
+     "command": {
+      "work_status": "switch"
+     },
+     "device_class": "SwitchDeviceClass.SWITCH",
+     "rationale": [
+      0,
+      1
+     ]
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xBC": {
+  "centralized": [],
+  "entities": {
+   "SENSOR": {
+    "co2_value": {
+     "device_class": "SensorDeviceClass.CO2"
+    },
+    "humidity": {
+     "device_class": "SensorDeviceClass.HUMIDITY"
+    },
+    "indoor_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "pm10_value": {
+     "device_class": "SensorDeviceClass.PM10"
+    },
+    "pm25_value": {
+     "device_class": "SensorDeviceClass.PM25"
+    },
+    "voltage": {
+     "device_class": "SensorDeviceClass.BATTERY"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xBF": {
+  "centralized": [],
+  "entities": {
+   "BINARY_SENSOR": {
+    "camera_status": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "change_water": {
+     "device_class": "BinarySensorDeviceClass.RUNNING",
+     "rationale": [
+      0,
+      1
+     ]
+    },
+    "clean_scale": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM",
+     "rationale": [
+      0,
+      1
+     ]
+    },
+    "clean_sink_ponding": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM",
+     "rationale": [
+      0,
+      1
+     ]
+    },
+    "dissipate_heat": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "door_open": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "flip_side": {
+     "device_class": "BinarySensorDeviceClass.RUNNING",
+     "rationale": [
+      0,
+      1
+     ]
+    },
+    "high_temperature_work": {
+     "device_class": "BinarySensorDeviceClass.RUNNING",
+     "rationale": [
+      0,
+      1
+     ]
+    },
+    "lack_box": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM",
+     "rationale": [
+      0,
+      1
+     ]
+    },
+    "lack_water": {
+     "device_class": "BinarySensorDeviceClass.RUNNING",
+     "rationale": [
+      0,
+      1
+     ]
+    },
+    "live_video_status": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "pre_heat": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    }
+   },
+   "SENSOR": {
+    "cur_temperature_above": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "cur_temperature_underside": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "set_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "temperature_above": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "temperature_underside": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "work_status": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "work_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xC1": {
+  "centralized": [],
+  "entities": {
+   "BINARY_SENSOR": {
+    "appoint_power": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "cold_power": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "hot_power": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "sleep_power": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "wait_power": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "warm_power": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    }
+   },
+   "CLIMATE": {
+    "heating": {
+     "current_temperature": "heating_temperature",
+     "hvac_modes": {
+      "heat": {
+       "heating_mode": 1,
+       "power": "on"
+      },
+      "off": {
+       "power": "off"
+      }
+     },
+     "max_temp": 75,
+     "min_temp": 30,
+     "power": "power",
+     "target_temperature": "heating_target_temperature"
+    }
+   },
+   "SELECT": {
+    "bash_mode": {
+     "options": {
+      "0": {
+       "bash_mode": 0
+      },
+      "1": {
+       "bash_mode": 1
+      },
+      "2": {
+       "bash_mode": 2
+      },
+      "3": {
+       "bash_mode": 3
+      }
+     }
+    },
+    "heating_mode": {
+     "options": {
+      "0": {
+       "heating_mode": 0
+      },
+      "1": {
+       "heating_mode": 1
+      },
+      "2": {
+       "heating_mode": 2
+      },
+      "3": {
+       "heating_mode": 3
+      }
+     }
+    },
+    "heating_unit_type": {
+     "options": {
+      "floor_heating": {
+       "heating_unit_type": "floor_heating"
+      },
+      "radiator": {
+       "heating_unit_type": "radiator"
+      }
+     }
+    },
+    "hot_style": {
+     "options": {
+      "1": {
+       "hot_style": 1
+      },
+      "2": {
+       "hot_style": 2
+      }
+     }
+    },
+    "three_way_mode": {
+     "options": {
+      "bath": {
+       "three_way_mode": "bath"
+      },
+      "heating": {
+       "three_way_mode": "heating"
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "activity_mode_target_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "bash_function": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "bash_mode": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "bash_target_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "bash_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "current_power": {
+     "device_class": "SensorDeviceClass.POWER"
+    },
+    "flow_volume": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "heating_gap_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "heating_mode": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "heating_target_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "heating_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "heating_unit_type": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "hot_style": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "in_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "last_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "light_gear": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "out_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "rated_power": {
+     "device_class": "SensorDeviceClass.POWER"
+    },
+    "sleep_mode_target_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "three_way_mode": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "user_mode_target_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    }
+   },
+   "SWITCH": {
+    "appoint_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "buzzer": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "cold_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "hot_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "pump": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "sleep_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "wait_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "warm_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    }
+   },
+   "WATER_HEATER": {
+    "water_heater": {
+     "current_temperature": "bash_temperature",
+     "max_temp": 75,
+     "min_temp": 30,
+     "power": "power",
+     "target_temperature": "bash_target_temperature"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xC2": {
+  "centralized": [],
+  "entities": {
+   "BINARY_SENSOR": {
+    "on_seat": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    }
+   },
+   "SELECT": {
+    "clean_mode": {
+     "options": {
+      "喷杆清洁保养": {
+       "clean_mode": "maintain"
+      },
+      "妇洗": {
+       "clean_mode": "woman"
+      },
+      "无": {
+       "clean_mode": "invalid"
+      },
+      "臀洗": {
+       "clean_mode": "normal"
+      }
+     }
+    },
+    "dry_gear": {
+     "options": {
+      "中档": {
+       "dry_gear": 2
+      },
+      "低档": {
+       "dry_gear": 1
+      },
+      "空档": {
+       "dry_gear": 0
+      },
+      "高档": {
+       "dry_gear": 3
+      }
+     }
+    },
+    "injector_position_normal": {
+     "options": {
+      "中前档": {
+       "injector_position_normal": 4
+      },
+      "中后档": {
+       "injector_position_normal": 2
+      },
+      "中档": {
+       "injector_position_normal": 3
+      },
+      "前档": {
+       "injector_position_normal": 5
+      },
+      "后档": {
+       "injector_position_normal": 1
+      },
+      "空档": {
+       "injector_position_normal": 0
+      }
+     }
+    },
+    "injector_position_woman": {
+     "options": {
+      "中前档": {
+       "injector_position_woman": 4
+      },
+      "中后档": {
+       "injector_position_woman": 2
+      },
+      "中档": {
+       "injector_position_woman": 3
+      },
+      "前档": {
+       "injector_position_woman": 5
+      },
+      "后档": {
+       "injector_position_woman": 1
+      },
+      "空档": {
+       "injector_position_woman": 0
+      }
+     }
+    },
+    "rinse_volume": {
+     "options": {
+      "大冲": {
+       "rinse_volume": "full"
+      },
+      "小冲": {
+       "rinse_volume": "half"
+      },
+      "无": {
+       "rinse_volume": "invalid"
+      }
+     }
+    },
+    "seat_gear": {
+     "options": {
+      "中低档": {
+       "seat_gear": 2
+      },
+      "中档": {
+       "seat_gear": 3
+      },
+      "中高档": {
+       "seat_gear": 4
+      },
+      "低档": {
+       "seat_gear": 1
+      },
+      "空档": {
+       "seat_gear": 0
+      },
+      "高档": {
+       "seat_gear": 5
+      }
+     }
+    },
+    "water_gear": {
+     "options": {
+      "中低档": {
+       "water_gear": 2
+      },
+      "中档": {
+       "water_gear": 3
+      },
+      "中高档": {
+       "water_gear": 4
+      },
+      "低档": {
+       "water_gear": 1
+      },
+      "空档": {
+       "water_gear": 0
+      },
+      "高档": {
+       "water_gear": 5
+      }
+     }
+    },
+    "water_pressure_normal": {
+     "options": {
+      "中低档": {
+       "water_pressure_normal": 2
+      },
+      "中档": {
+       "water_pressure_normal": 3
+      },
+      "中高档": {
+       "water_pressure_normal": 4
+      },
+      "低档": {
+       "water_pressure_normal": 1
+      },
+      "空档": {
+       "water_pressure_normal": 0
+      },
+      "高档": {
+       "water_pressure_normal": 5
+      }
+     }
+    },
+    "water_pressure_woman": {
+     "options": {
+      "中低档": {
+       "water_pressure_woman": 2
+      },
+      "中档": {
+       "water_pressure_woman": 3
+      },
+      "中高档": {
+       "water_pressure_woman": 4
+      },
+      "低档": {
+       "water_pressure_woman": 1
+      },
+      "空档": {
+       "water_pressure_woman": 0
+      },
+      "高档": {
+       "water_pressure_woman": 5
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "filter_use_per": {
+     "device_class": "SensorDeviceClass.BATTERY"
+    }
+   },
+   "SWITCH": {
+    "auto_deodorization": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "auto_eco": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "auto_rinse": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "dry": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "light_sensor": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "sedentary_remind": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xC3": {
+  "centralized": [],
+  "entities": {
+   "CLIMATE": {
+    "DHW": {
+     "current_temperature": "tank_actual_temp",
+     "hvac_modes": {
+      "heat": {
+       "dhw_power_state": "on"
+      },
+      "off": {
+       "dhw_power_state": "off"
+      }
+     },
+     "max_temp": "dhw_max_set_temp",
+     "min_temp": "dhw_min_set_temp",
+     "power": "dhw_power_state",
+     "target_temperature": "dhw_temp_set"
+    },
+    "Zone1": {
+     "hvac_modes": {
+      "heat": {
+       "zone1_power_state": "on"
+      },
+      "off": {
+       "zone1_power_state": "off"
+      }
+     },
+     "max_temp": "zone1_heat_max_set_temp",
+     "min_temp": "zone1_heat_min_set_temp",
+     "power": "zone1_power_state",
+     "target_temperature": "zone1_temp_set"
+    }
+   },
+   "SENSOR": {
+    "room_temp_set": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "run_mode_set": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "t4": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "tank_actual_temp": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    }
+   },
+   "SWITCH": {
+    "fastdhw_state": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "forcetbh_state": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xCA": {
+  "centralized": [
+   "freezing_mode",
+   "intelligent_mode",
+   "energy_saving_mode",
+   "holiday_mode",
+   "moisturize_mode",
+   "preservation_mode",
+   "acme_freezing_mode",
+   "variable_mode",
+   "storage_power",
+   "left_flexzone_power",
+   "right_flexzone_power",
+   "freezing_power",
+   "storage_temperature",
+   "freezing_temperature",
+   "left_flexzone_temperature",
+   "right_flexzone_temperature"
+  ],
+  "entities": {
+   "BINARY_SENSOR": {
+    "bar_door_state": {
+     "device_class": "BinarySensorDeviceClass.DOOR"
+    },
+    "flexzone_door_state": {
+     "device_class": "BinarySensorDeviceClass.DOOR"
+    },
+    "freezer_door_state": {
+     "device_class": "BinarySensorDeviceClass.DOOR"
+    },
+    "ice_machine_full": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "is_error": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "storage_door_state": {
+     "device_class": "BinarySensorDeviceClass.DOOR"
+    },
+    "storage_ice_full_tips": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "storage_ice_home_door_state": {
+     "device_class": "BinarySensorDeviceClass.DOOR"
+    }
+   },
+   "CLIMATE": {
+    "freezing_zone": {
+     "current_temperature": "freezing_real_temperature",
+     "hvac_modes": {
+      "cool": {
+       "freezing_power": "on"
+      },
+      "off": {
+       "freezing_power": "off"
+      }
+     },
+     "max_temp": -10,
+     "min_temp": -30,
+     "power": "freezing_power",
+     "target_temperature": "freezing_temperature"
+    },
+    "left_flexzone": {
+     "current_temperature": "left_variable_real_temperature",
+     "hvac_modes": {
+      "cool": {
+       "left_flexzone_power": "on"
+      },
+      "off": {
+       "left_flexzone_power": "off"
+      }
+     },
+     "max_temp": 10,
+     "min_temp": -30,
+     "power": "left_flexzone_power",
+     "target_temperature": "left_flexzone_temperature"
+    },
+    "right_flexzone": {
+     "current_temperature": "right_variable_real_temperature",
+     "hvac_modes": {
+      "cool": {
+       "right_flexzone_power": "on"
+      },
+      "off": {
+       "right_flexzone_power": "off"
+      }
+     },
+     "max_temp": 10,
+     "min_temp": -30,
+     "power": "right_flexzone_power",
+     "target_temperature": "right_flexzone_temperature"
+    },
+    "storage_zone": {
+     "current_temperature": "refrigeration_real_temperature",
+     "hvac_modes": {
+      "cool": {
+       "storage_power": "on"
+      },
+      "off": {
+       "storage_power": "off"
+      }
+     },
+     "max_temp": 10,
+     "min_temp": -10,
+     "power": "storage_power",
+     "target_temperature": "storage_temperature"
+    }
+   },
+   "SELECT": {
+    "food_site": {
+     "options": {
+      "left_freezing_room": {
+       "food_site": "left_freezing_room"
+      },
+      "right_freezing_room": {
+       "food_site": "right_freezing_room"
+      }
+     }
+    },
+    "icea_bar_function_switch": {
+     "options": {
+      "default": {
+       "icea_bar_function_switch": "default"
+      },
+      "freezing": {
+       "icea_bar_function_switch": "freezing"
+      },
+      "refrigeration": {
+       "icea_bar_function_switch": "refrigeration"
+      }
+     }
+    },
+    "temperature_unit": {
+     "options": {
+      "celsius": {
+       "temperature_unit": "celsius"
+      },
+      "fahrenheit": {
+       "temperature_unit": "fahrenheit"
+      }
+     }
+    },
+    "variable_mode": {
+     "options": {
+      "cold_drink_mode": {
+       "variable_mode": "cold_drink_mode"
+      },
+      "dry_zone_mode": {
+       "variable_mode": "dry_zone_mode"
+      },
+      "freeze_mode": {
+       "variable_mode": "freeze_mode"
+      },
+      "freeze_warm_mode": {
+       "variable_mode": "freeze_warm_mode"
+      },
+      "fresh_product_mode": {
+       "variable_mode": "fresh_product_mode"
+      },
+      "none_mode": {
+       "variable_mode": "none_mode"
+      },
+      "partial_freezing_mode": {
+       "variable_mode": "partial_freezing_mode"
+      },
+      "soft_freezing_mode": {
+       "variable_mode": "soft_freezing_mode"
+      },
+      "zero_fresh_mode": {
+       "variable_mode": "zero_fresh_mode"
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "fast_cold_minute": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "fast_freeze_minute": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "freeze_fahrenheit_level": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "freezing_real_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "freezing_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "function_zone_level": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "interval_room_humidity_level": {
+     "device_class": "SensorDeviceClass.HUMIDITY"
+    },
+    "leach_expire_day": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "left_flexzone_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "left_variable_real_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "normal_zone_level": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "power_consumption_high": {
+     "device_class": "SensorDeviceClass.POWER"
+    },
+    "power_consumption_low": {
+     "device_class": "SensorDeviceClass.POWER"
+    },
+    "refrigeration_fahrenheit_level": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "refrigeration_real_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "right_flexzone_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "right_variable_real_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "storage_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    }
+   },
+   "SWITCH": {
+    "acme_freezing_mode": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "acquire_icea_mode_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "acquire_water_mode_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "all_refrigeration_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "brash_icea_mode_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "cross_peak_electricity": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "dry_zone": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "electronic_smell": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "energy_saving_mode": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "eradicate_pesticide_residue": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "floodlight_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "freezing_ice_machine_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "freezing_mode": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "freezing_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "holiday_mode": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "humidify_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "ice_mouth_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "icea_mode_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "intelligent_mode": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "left_flexzone_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "microcrystal_fresh": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "milk_mode_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "moisturize_mode": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "performance_mode": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "plasma_aseptic_mode_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "preservation_mode": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "radar_mode_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "remove_dew_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "right_flexzone_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "storage_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "unfreeze_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xCC": {
+  "centralized": [],
+  "entities": {
+   "CLIMATE": {
+    "thermostat": {
+     "current_temperature": "temperature.room",
+     "fan_modes": {
+      "auto": {
+       "wind_speed.level": 6
+      },
+      "full": {
+       "wind_speed.level": 5
+      },
+      "high": {
+       "wind_speed.level": 4
+      },
+      "low": {
+       "wind_speed.level": 2
+      },
+      "medium": {
+       "wind_speed.level": 3
+      },
+      "silent": {
+       "wind_speed.level": 1
+      }
+     },
+     "hvac_modes": {
+      "cool": {
+       "mode.current": "cool",
+       "power": "on"
+      },
+      "dry": {
+       "mode.current": "dry",
+       "power": "on"
+      },
+      "fan_only": {
+       "mode.current": "fan",
+       "power": "on"
+      },
+      "heat": {
+       "mode.current": "heat",
+       "power": "on"
+      },
+      "off": {
+       "power": "off"
+      }
+     },
+     "max_temp": 30,
+     "min_temp": 17,
+     "power": "power",
+     "preset_modes": {
+      "boost": {
+       "strong.status": "on"
+      },
+      "eco": {
+       "eco.status": "on"
+      },
+      "humidify": {
+       "humidification.value": "1"
+      },
+      "none": {
+       "eco.status": "off",
+       "humidification.value": "0",
+       "selfclean.status": "off",
+       "sterilize.status": "off",
+       "strong.status": "off"
+      },
+      "selfclean": {
+       "selfclean.status": "on"
+      },
+      "sterilize": {
+       "sterilize.status": "on"
+      }
+     },
+     "swing_modes": {
+      "both": {
+       "swing.multiple": "true"
+      },
+      "horizontal": {
+       "swing.louver_horizontal.enable": "true"
+      },
+      "off": {
+       "swing.multiple": "false"
+      },
+      "vertical": {
+       "swing.louver_vertical.enable": "true"
+      }
+     },
+     "target_temperature": "temperature.current"
+    }
+   },
+   "SELECT": {
+    "mode": {
+     "options": {
+      "cool": {
+       "mode.current": "cool"
+      },
+      "dry": {
+       "mode.current": "dry"
+      },
+      "fan": {
+       "mode.current": "fan"
+      },
+      "heat": {
+       "mode.current": "heat"
+      }
+     }
+    },
+    "ptc": {
+     "options": {
+      "auto": {
+       "ptc.status": "auto"
+      },
+      "off": {
+       "ptc.status": "off"
+      },
+      "on": {
+       "ptc.status": "on"
+      },
+      "separate": {
+       "ptc.status": "separate"
+      }
+     }
+    },
+    "swing_horizontal": {
+     "options": {
+      "1": {
+       "swing.louver_horizontal.level": "1"
+      },
+      "2": {
+       "swing.louver_horizontal.level": "2"
+      },
+      "3": {
+       "swing.louver_horizontal.level": "3"
+      },
+      "4": {
+       "swing.louver_horizontal.level": "4"
+      },
+      "5": {
+       "swing.louver_horizontal.level": "5"
+      }
+     }
+    },
+    "swing_louver": {
+     "options": {
+      "1": {
+       "swing.louver1": "1"
+      },
+      "2": {
+       "swing.louver1": "2"
+      },
+      "3": {
+       "swing.louver1": "3"
+      },
+      "4": {
+       "swing.louver1": "4"
+      },
+      "5": {
+       "swing.louver1": "5"
+      }
+     }
+    },
+    "swing_vertical": {
+     "options": {
+      "1": {
+       "swing.louver_vertical.level": "1"
+      },
+      "2": {
+       "swing.louver_vertical.level": "2"
+      },
+      "3": {
+       "swing.louver_vertical.level": "3"
+      },
+      "4": {
+       "swing.louver_vertical.level": "4"
+      },
+      "5": {
+       "swing.louver_vertical.level": "5"
+      }
+     }
+    },
+    "wind_feeling_mode": {
+     "options": {
+      "close": {
+       "wind_feeling.current": "close"
+      },
+      "soft": {
+       "wind_feeling.current": "soft"
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "backup_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "co2_value": {
+     "device_class": "SensorDeviceClass.CO2"
+    },
+    "cur_fault_code": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "hcho_value": {
+     "device_class": "SensorDeviceClass.VOLATILE_ORGANIC_COMPOUNDS"
+    },
+    "mode": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "outside_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "pm25_value": {
+     "device_class": "SensorDeviceClass.PM25"
+    },
+    "room_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "selfclean_time_left": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "timer_off_timeout": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "timer_on_timeout": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "wind_speed_level": {
+     "device_class": "SensorDeviceClass.ENUM"
+    }
+   },
+   "SWITCH": {
+    "diagnose": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "eco": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "filter_notification": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "idu_light": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "idu_silent": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "idu_sleep": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "selfclean": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "strong": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xCD": {
+  "centralized": [],
+  "entities": {
+   "CLIMATE": {
+    "water_heater": {
+     "current_temperature": "cur_temperature",
+     "hvac_modes": {
+      "heat": {
+       "power": "on"
+      },
+      "off": {
+       "power": "off"
+      }
+     },
+     "max_temp": 75,
+     "min_temp": 38,
+     "power": "power",
+     "preset_modes": {
+      "标准": {
+       "mode": "standard"
+      },
+      "节能": {
+       "mode": "energy"
+      },
+      "速热": {
+       "mode": "compatibilizing"
+      }
+     },
+     "target_temperature": "temperature"
+    }
+   },
+   "SENSOR": {
+    "cur_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    }
+   },
+   "SWITCH": {
+    "mute": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xCE": {
+  "centralized": [
+   "power",
+   "mode_state",
+   "fan_set",
+   "room_temp_value",
+   "humidity_set"
+  ],
+  "entities": {
+   "SELECT": {
+    "fan_set": {
+     "options": {
+      "auto": {
+       "fan_set": "4"
+      },
+      "high": {
+       "fan_set": "3"
+      },
+      "low": {
+       "fan_set": "1"
+      },
+      "medium": {
+       "fan_set": "2"
+      },
+      "off": {
+       "fan_set": "0"
+      }
+     }
+    },
+    "mode_state": {
+     "options": {
+      "auto": {
+       "mode_state": "auto"
+      },
+      "energy_save": {
+       "mode_state": "energy_save"
+      },
+      "manual": {
+       "mode_state": "manual"
+      },
+      "passby": {
+       "mode_state": "passby"
+      },
+      "sleep": {
+       "mode_state": "sleep"
+      },
+      "ultimate": {
+       "mode_state": "ultimate"
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "change_net_set_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "change_net_used_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "change_set_real_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "clean_net_set_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "clean_net_used_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "clean_set_real_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "co2_value": {
+     "device_class": "SensorDeviceClass.CO2"
+    },
+    "error_code": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "hcho_value": {
+     "device_class": "SensorDeviceClass.VOLATILE_ORGANIC_COMPOUNDS"
+    },
+    "humidity_set": {
+     "device_class": "SensorDeviceClass.HUMIDITY"
+    },
+    "humidity_value": {
+     "device_class": "SensorDeviceClass.HUMIDITY"
+    },
+    "machine_type": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "pm25_value": {
+     "device_class": "SensorDeviceClass.PM25"
+    },
+    "room_aqi_value": {
+     "device_class": "SensorDeviceClass.AQI"
+    },
+    "room_temp_value": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "tvoc_value": {
+     "device_class": "SensorDeviceClass.VOLATILE_ORGANIC_COMPOUNDS"
+    }
+   },
+   "SWITCH": {
+    "change_net_change_flg": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "clean_net_clean_flg": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "co2_check_enable": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "condensation_state": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "esp_enable": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "esp_state": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "freeze_state": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "function_set_energy_save": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "function_set_link": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "function_set_prheat": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "function_set_sleep": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "function_set_ultimate": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "hcho_check_enable": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "humidity_check_enable": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "humidity_state": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "lock_state": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "passby_enable": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "pm25_check_enable": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "preheat_enable": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "preheat_state": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "remain_able": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "timer_state": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xCF": {
+  "centralized": [
+   "power_state",
+   "run_mode",
+   "temp_set",
+   "heat_enable",
+   "cool_enable"
+  ],
+  "entities": {
+   "CLIMATE": {
+    "thermostat": {
+     "current_temperature": "cur_temp",
+     "hvac_modes": {
+      "auto": {
+       "cool_enable": "on",
+       "heat_enable": "on",
+       "power_state": "on",
+       "run_mode": "auto"
+      },
+      "cool": {
+       "cool_enable": "on",
+       "power_state": "on",
+       "run_mode": "cool"
+      },
+      "heat": {
+       "heat_enable": "on",
+       "power_state": "on",
+       "run_mode": "heat"
+      },
+      "off": {
+       "power_state": "off"
+      }
+     },
+     "max_temp": 70,
+     "min_temp": 5,
+     "power": "power_state",
+     "target_temperature": "temp_set"
+    },
+    "thermostat_1": {
+     "current_temperature": "room_temp1",
+     "fan_modes": {
+      "auto": {
+       "fan_level_set1": "0"
+      },
+      "high": {
+       "fan_level_set1": "3"
+      },
+      "low": {
+       "fan_level_set1": "1"
+      },
+      "medium": {
+       "fan_level_set1": "2"
+      }
+     },
+     "hvac_modes": {
+      "auto": {
+       "thermostat_power_state1": "on"
+      },
+      "off": {
+       "thermostat_power_state1": "off"
+      }
+     },
+     "max_temp": 70,
+     "min_temp": 5,
+     "power": "thermostat_power_state1",
+     "preset_modes": {
+      "cool": {
+       "mode_set1": "1",
+       "thermostat_power_state1": "on"
+      },
+      "fan_only": {
+       "mode_set1": "0",
+       "thermostat_power_state1": "on"
+      },
+      "ground": {
+       "mode_set1": "3",
+       "thermostat_power_state1": "on"
+      },
+      "heat": {
+       "mode_set1": "2",
+       "thermostat_power_state1": "on"
+      },
+      "heat_ground": {
+       "mode_set1": "4",
+       "thermostat_power_state1": "on"
+      },
+      "none": {
+       "thermostat_power_state1": "off"
+      }
+     },
+     "target_temperature": "temp_set1"
+    },
+    "thermostat_2": {
+     "current_temperature": "room_temp2",
+     "fan_modes": {
+      "auto": {
+       "fan_level_set2": "0"
+      },
+      "high": {
+       "fan_level_set2": "3"
+      },
+      "low": {
+       "fan_level_set2": "1"
+      },
+      "medium": {
+       "fan_level_set2": "2"
+      }
+     },
+     "hvac_modes": {
+      "auto": {
+       "thermostat_power_state2": "on"
+      },
+      "off": {
+       "thermostat_power_state2": "off"
+      }
+     },
+     "max_temp": 70,
+     "min_temp": 5,
+     "power": "thermostat_power_state2",
+     "preset_modes": {
+      "cool": {
+       "mode_set2": "1",
+       "thermostat_power_state2": "on"
+      },
+      "fan_only": {
+       "mode_set2": "0",
+       "thermostat_power_state2": "on"
+      },
+      "ground": {
+       "mode_set2": "3",
+       "thermostat_power_state2": "on"
+      },
+      "heat": {
+       "mode_set2": "2",
+       "thermostat_power_state2": "on"
+      },
+      "heat_ground": {
+       "mode_set2": "4",
+       "thermostat_power_state2": "on"
+      },
+      "none": {
+       "thermostat_power_state2": "off"
+      }
+     },
+     "target_temperature": "temp_set2"
+    },
+    "thermostat_3": {
+     "current_temperature": "room_temp3",
+     "fan_modes": {
+      "auto": {
+       "fan_level_set3": "0"
+      },
+      "high": {
+       "fan_level_set3": "3"
+      },
+      "low": {
+       "fan_level_set3": "1"
+      },
+      "medium": {
+       "fan_level_set3": "2"
+      }
+     },
+     "hvac_modes": {
+      "auto": {
+       "thermostat_power_state3": "on"
+      },
+      "off": {
+       "thermostat_power_state3": "off"
+      }
+     },
+     "max_temp": 70,
+     "min_temp": 5,
+     "power": "thermostat_power_state3",
+     "preset_modes": {
+      "cool": {
+       "mode_set3": "1",
+       "thermostat_power_state3": "on"
+      },
+      "fan_only": {
+       "mode_set3": "0",
+       "thermostat_power_state3": "on"
+      },
+      "ground": {
+       "mode_set3": "3",
+       "thermostat_power_state3": "on"
+      },
+      "heat": {
+       "mode_set3": "2",
+       "thermostat_power_state3": "on"
+      },
+      "heat_ground": {
+       "mode_set3": "4",
+       "thermostat_power_state3": "on"
+      },
+      "none": {
+       "thermostat_power_state3": "off"
+      }
+     },
+     "target_temperature": "temp_set3"
+    },
+    "thermostat_4": {
+     "current_temperature": "room_temp4",
+     "fan_modes": {
+      "auto": {
+       "fan_level_set4": "0"
+      },
+      "high": {
+       "fan_level_set4": "3"
+      },
+      "low": {
+       "fan_level_set4": "1"
+      },
+      "medium": {
+       "fan_level_set4": "2"
+      }
+     },
+     "hvac_modes": {
+      "auto": {
+       "thermostat_power_state4": "on"
+      },
+      "off": {
+       "thermostat_power_state4": "off"
+      }
+     },
+     "max_temp": 70,
+     "min_temp": 5,
+     "power": "thermostat_power_state4",
+     "preset_modes": {
+      "cool": {
+       "mode_set4": "1",
+       "thermostat_power_state4": "on"
+      },
+      "fan_only": {
+       "mode_set4": "0",
+       "thermostat_power_state4": "on"
+      },
+      "ground": {
+       "mode_set4": "3",
+       "thermostat_power_state4": "on"
+      },
+      "heat": {
+       "mode_set4": "2",
+       "thermostat_power_state4": "on"
+      },
+      "heat_ground": {
+       "mode_set4": "4",
+       "thermostat_power_state4": "on"
+      },
+      "none": {
+       "thermostat_power_state4": "off"
+      }
+     },
+     "target_temperature": "temp_set4"
+    },
+    "thermostat_5": {
+     "current_temperature": "room_temp5",
+     "fan_modes": {
+      "auto": {
+       "fan_level_set5": "0"
+      },
+      "high": {
+       "fan_level_set5": "3"
+      },
+      "low": {
+       "fan_level_set5": "1"
+      },
+      "medium": {
+       "fan_level_set5": "2"
+      }
+     },
+     "hvac_modes": {
+      "auto": {
+       "thermostat_power_state5": "on"
+      },
+      "off": {
+       "thermostat_power_state5": "off"
+      }
+     },
+     "max_temp": 70,
+     "min_temp": 5,
+     "power": "thermostat_power_state5",
+     "preset_modes": {
+      "cool": {
+       "mode_set5": "1",
+       "thermostat_power_state5": "on"
+      },
+      "fan_only": {
+       "mode_set5": "0",
+       "thermostat_power_state5": "on"
+      },
+      "ground": {
+       "mode_set5": "3",
+       "thermostat_power_state5": "on"
+      },
+      "heat": {
+       "mode_set5": "2",
+       "thermostat_power_state5": "on"
+      },
+      "heat_ground": {
+       "mode_set5": "4",
+       "thermostat_power_state5": "on"
+      },
+      "none": {
+       "thermostat_power_state5": "off"
+      }
+     },
+     "target_temperature": "temp_set5"
+    }
+   },
+   "SELECT": {
+    "run_mode": {
+     "options": {
+      "auto": {
+       "run_mode": "auto"
+      },
+      "cool": {
+       "run_mode": "cool"
+      },
+      "dry": {
+       "run_mode": "dry"
+      },
+      "fan": {
+       "run_mode": "fan"
+      },
+      "heat": {
+       "run_mode": "heat"
+      }
+     }
+    },
+    "temp_type": {
+     "options": {
+      "outdoor_temperature": {
+       "temp_type": "outdoor_temperature"
+      },
+      "room_temperature": {
+       "temp_type": "room_temperature"
+      },
+      "water_temperature": {
+       "temp_type": "water_temperature"
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "auto_max_set_temp": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "auto_min_set_temp": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "cool_max_set_temp": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "cool_min_set_temp": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "cur_temp": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "error_code": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "heat_max_set_temp": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "heat_min_set_temp": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "mode": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "preheat_max_set_temp": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "preheat_min_set_temp": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "preheat_on_set_temp": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "temp_set": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    }
+   },
+   "SWITCH": {
+    "comp_state": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "cool_enable": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "day_time_state": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "defrost_state": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "energysaving_state1": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "energysaving_state2": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "energysaving_state3": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "energysaving_state4": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "energysaving_state5": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "freeze_state": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "heat_enable": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "holiday_on_state": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "holiday_set_state": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "holiday_state": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "power_state": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "pre_heat": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "room_temp_ctrl": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "room_temp_set": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "silence_set_state": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "silence_state": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "sleep_state1": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "sleep_state2": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "sleep_state3": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "sleep_state4": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "sleep_state5": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "time_set_state": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "warn_state": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "week_time_state": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xD9": {
+  "centralized": [],
+  "entities": {
+   "BINARY_SENSOR": {
+    "db_bucket_water_overheating": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "db_detergent_needed": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "db_door_opened": {
+     "device_class": "BinarySensorDeviceClass.OPENING"
+    },
+    "db_drying_tunnel_overheating": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    }
+   },
+   "LOCK": {
+    "db_baby_lock": {
+     "rationale": [
+      0,
+      1
+     ]
+    }
+   },
+   "SELECT": {
+    "db_dehydration_speed": {
+     "options": {
+      "1000转": {
+       "db_dehydration_speed": 4
+      },
+      "800转": {
+       "db_dehydration_speed": 3
+      },
+      "免脱水": {
+       "db_dehydration_speed": 0
+      }
+     }
+    },
+    "db_detergent": {
+     "options": {
+      "L1": {
+       "db_detergent": 1
+      },
+      "L2": {
+       "db_detergent": 2
+      },
+      "L3": {
+       "db_detergent": 3
+      },
+      "关闭": {
+       "db_detergent": 0
+      }
+     }
+    },
+    "db_dry": {
+     "options": {
+      "关闭": {
+       "db_dry": 0
+      },
+      "定时120": {
+       "db_dry": 7
+      },
+      "定时180": {
+       "db_dry": 11
+      },
+      "定时240": {
+       "db_dry": 12
+      },
+      "定时30": {
+       "db_dry": 4
+      },
+      "定时60": {
+       "db_dry": 5
+      },
+      "智能": {
+       "db_dry": 1
+      }
+     }
+    },
+    "db_location_selection": {
+     "options": {
+      "left": {
+       "db_location_selection": "left"
+      },
+      "right": {
+       "db_location_selection": "right"
+      }
+     }
+    },
+    "db_program": {
+     "options": {
+      "baby_clothes": {
+       "db_program": "baby_clothes"
+      },
+      "baby_clothes_dry": {
+       "db_program": 151
+      },
+      "clean_stains": {
+       "db_program": "clean_stains"
+      },
+      "cold_wash": {
+       "db_program": "cold_wash"
+      },
+      "cook_wash": {
+       "db_program": "cook_wash"
+      },
+      "fast_wash": {
+       "db_program": 137
+      },
+      "hot_wind_dry": {
+       "db_program": 153
+      },
+      "rinsing_dehydration": {
+       "db_program": "rinsing_dehydration"
+      },
+      "self_wash_5": {
+       "db_program": "self_wash_5"
+      },
+      "single_dehytration": {
+       "db_program": "single_dehytration"
+      },
+      "single_drying": {
+       "db_program": "single_drying"
+      },
+      "small_wash_dry": {
+       "db_program": 138
+      },
+      "socks": {
+       "db_program": 148
+      },
+      "standard": {
+       "db_program": "standard"
+      },
+      "underpants": {
+       "db_program": 156
+      },
+      "underwear": {
+       "db_program": "underwear"
+      },
+      "water_ssp": {
+       "db_program": "water_ssp"
+      }
+     }
+    },
+    "db_rinse_count": {
+     "options": {
+      "1次": {
+       "db_rinse_count": 1
+      },
+      "2次": {
+       "db_rinse_count": 2
+      },
+      "3次": {
+       "db_rinse_count": 3
+      },
+      "4次": {
+       "db_rinse_count": 4
+      },
+      "5次": {
+       "db_rinse_count": 5
+      }
+     }
+    },
+    "db_temperature": {
+     "options": {
+      "30℃": {
+       "db_temperature": 3
+      },
+      "40℃": {
+       "db_temperature": 4
+      },
+      "60℃": {
+       "db_temperature": 5
+      },
+      "95℃": {
+       "db_temperature": 6
+      },
+      "冷水": {
+       "db_temperature": 0
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "db_error_code": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "db_progress": {
+     "device_class": "SensorDeviceClass.BATTERY"
+    },
+    "db_remain_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "db_running_status": {
+     "device_class": "SensorDeviceClass.ENUM"
+    }
+   },
+   "SWITCH": {
+    "db_control_status": {
+     "device_class": "SwitchDeviceClass.SWITCH",
+     "rationale": [
+      "pause",
+      "start"
+     ]
+    },
+    "db_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xDA": {
+  "centralized": [],
+  "entities": {
+   "BINARY_SENSOR": {
+    "bucket_water_overheating": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "detergent_lack": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "door_opened": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "softener_lack": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    }
+   },
+   "SELECT": {
+    "mode": {
+     "options": {
+      "continus": {
+       "mode": "continus"
+      },
+      "dry": {
+       "mode": "dry"
+      },
+      "normal": {
+       "mode": "normal"
+      }
+     }
+    },
+    "program": {
+     "options": {
+      "家纺": {
+       "program": "blanket"
+      },
+      "强洗": {
+       "program": "strong_wash"
+      },
+      "标准": {
+       "program": "standard"
+      },
+      "桶自洁": {
+       "program": "bucket_self_clean"
+      },
+      "浸洗": {
+       "program": "embathe"
+      },
+      "童装": {
+       "program": "child"
+      },
+      "羊毛": {
+       "program": "wool"
+      },
+      "记忆": {
+       "program": "memory"
+      },
+      "速洗": {
+       "program": "fast"
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "appointment_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "error_code": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "progress": {
+     "device_class": "SensorDeviceClass.BATTERY"
+    },
+    "remain_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "running_status": {
+     "device_class": "SensorDeviceClass.ENUM"
+    }
+   },
+   "SWITCH": {
+    "control_status": {
+     "rationale": [
+      "pause",
+      "start"
+     ]
+    },
+    "power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xDB": {
+  "centralized": [],
+  "entities": {
+   "BINARY_SENSOR": {
+    "bucket_water_overheating": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "detergent_lack": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "door_opened": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "softener_lack": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    }
+   },
+   "SELECT": {
+    "mode": {
+     "options": {
+      "factory_test": {
+       "mode": "factory_test"
+      },
+      "normal": {
+       "mode": "normal"
+      },
+      "normal_continus": {
+       "mode": "normal_continus"
+      },
+      "service": {
+       "mode": "service"
+      }
+     }
+    },
+    "program": {
+     "options": {
+      "air_wash": {
+       "program": "air_wash"
+      },
+      "aromatherapy": {
+       "program": "aromatherapy"
+      },
+      "baby_clothes": {
+       "program": "baby_clothes"
+      },
+      "baby_clothes_min": {
+       "program": "baby_clothes_min"
+      },
+      "bath_towel": {
+       "program": "bath_towel"
+      },
+      "big": {
+       "program": "big"
+      },
+      "bucket_dry": {
+       "program": "bucket_dry"
+      },
+      "clean_stains": {
+       "program": "clean_stains"
+      },
+      "cold_wash": {
+       "program": "cold_wash"
+      },
+      "color": {
+       "program": "color"
+      },
+      "cook_wash": {
+       "program": "cook_wash"
+      },
+      "cotton": {
+       "program": "cotton"
+      },
+      "dehydration_min": {
+       "program": "dehydration_min"
+      },
+      "diy0": {
+       "program": "diy0"
+      },
+      "diy1": {
+       "program": "diy1"
+      },
+      "diy2": {
+       "program": "diy2"
+      },
+      "down_jacket": {
+       "program": "down_jacket"
+      },
+      "eco": {
+       "program": "eco"
+      },
+      "enzyme": {
+       "program": "enzyme"
+      },
+      "fast_dry": {
+       "program": "fast_dry"
+      },
+      "fast_wash": {
+       "program": "fast_wash"
+      },
+      "fast_wash_30": {
+       "program": "fast_wash_30"
+      },
+      "fast_wash_60": {
+       "program": "fast_wash_60"
+      },
+      "fast_wash_min": {
+       "program": "fast_wash_min"
+      },
+      "fiber": {
+       "program": "fiber"
+      },
+      "fitness_clothes": {
+       "program": "fitness_clothes"
+      },
+      "fresh_air": {
+       "program": "fresh_air"
+      },
+      "fresh_remove_wrinkle": {
+       "program": "fresh_remove_wrinkle"
+      },
+      "green_wool": {
+       "program": "green_wool"
+      },
+      "hanfu_autumn_winter": {
+       "program": "hanfu_autumn_winter"
+      },
+      "hanfu_spring_summer": {
+       "program": "hanfu_spring_summer"
+      },
+      "hanfu_wash": {
+       "program": "hanfu_wash"
+      },
+      "heart_wash": {
+       "program": "heart_wash"
+      },
+      "insight_wash": {
+       "program": "insight_wash"
+      },
+      "intelligent": {
+       "program": "intelligent"
+      },
+      "jacket": {
+       "program": "jacket"
+      },
+      "jean": {
+       "program": "jean"
+      },
+      "kids": {
+       "program": "kids"
+      },
+      "love": {
+       "program": "love"
+      },
+      "mink": {
+       "program": "mink"
+      },
+      "mixed_wash": {
+       "program": "mixed_wash"
+      },
+      "mixed_wash_min": {
+       "program": "mixed_wash_min"
+      },
+      "new_clothes_wash": {
+       "program": "new_clothes_wash"
+      },
+      "new_water_cotton": {
+       "program": "new_water_cotton"
+      },
+      "night_fresh_wash": {
+       "program": "night_fresh_wash"
+      },
+      "no_channeling_color": {
+       "program": "no_channeling_color"
+      },
+      "outdoor": {
+       "program": "outdoor"
+      },
+      "prevent_allergy": {
+       "program": "prevent_allergy"
+      },
+      "quick_wash": {
+       "program": "quick_wash"
+      },
+      "remove_mite_wash": {
+       "program": "remove_mite_wash"
+      },
+      "rinsing_dehydration": {
+       "program": "rinsing_dehydration"
+      },
+      "scald_wash": {
+       "program": "scald_wash"
+      },
+      "self_wash_5": {
+       "program": "self_wash_5"
+      },
+      "self_wash_min": {
+       "program": "self_wash_min"
+      },
+      "shirt": {
+       "program": "shirt"
+      },
+      "silk": {
+       "program": "silk"
+      },
+      "silk_wash": {
+       "program": "silk_wash"
+      },
+      "single_dehytration": {
+       "program": "single_dehytration"
+      },
+      "single_drying": {
+       "program": "single_drying"
+      },
+      "skin_care_wash": {
+       "program": "skin_care_wash"
+      },
+      "soft_wash": {
+       "program": "soft_wash"
+      },
+      "specialist": {
+       "program": "specialist"
+      },
+      "sport_clothes": {
+       "program": "sport_clothes"
+      },
+      "spring_autumn_wash": {
+       "program": "spring_autumn_wash"
+      },
+      "ssp": {
+       "program": "ssp"
+      },
+      "standard": {
+       "program": "standard"
+      },
+      "steam_sterilize_wash": {
+       "program": "steam_sterilize_wash"
+      },
+      "steep": {
+       "program": "steep"
+      },
+      "sterilize_wash": {
+       "program": "sterilize_wash"
+      },
+      "summer_wash": {
+       "program": "summer_wash"
+      },
+      "tube_clean_all": {
+       "program": "tube_clean_all"
+      },
+      "underwear": {
+       "program": "underwear"
+      },
+      "wash_drying_60": {
+       "program": "wash_drying_60"
+      },
+      "water_cold_wash": {
+       "program": "water_cold_wash"
+      },
+      "water_cotton": {
+       "program": "water_cotton"
+      },
+      "water_eco": {
+       "program": "water_eco"
+      },
+      "water_fast_wash_30": {
+       "program": "water_fast_wash_30"
+      },
+      "water_fiber": {
+       "program": "water_fiber"
+      },
+      "water_intelligent": {
+       "program": "water_intelligent"
+      },
+      "water_intense_wash": {
+       "program": "water_intense_wash"
+      },
+      "water_kids": {
+       "program": "water_kids"
+      },
+      "water_mixed_wash": {
+       "program": "water_mixed_wash"
+      },
+      "water_outdoor": {
+       "program": "water_outdoor"
+      },
+      "water_prevent_allergy": {
+       "program": "water_prevent_allergy"
+      },
+      "water_remove_mite_wash": {
+       "program": "water_remove_mite_wash"
+      },
+      "water_ssp": {
+       "program": "water_ssp"
+      },
+      "water_steep": {
+       "program": "water_steep"
+      },
+      "water_underwear": {
+       "program": "water_underwear"
+      },
+      "white_clothes_clean": {
+       "program": "white_clothes_clean"
+      },
+      "winter_wash": {
+       "program": "winter_wash"
+      },
+      "wool": {
+       "program": "wool"
+      }
+     }
+    },
+    "water_level": {
+     "options": {
+      "auto": {
+       "water_level": "auto"
+      },
+      "high": {
+       "water_level": "high"
+      },
+      "low": {
+       "water_level": "low"
+      },
+      "medium": {
+       "water_level": "mid"
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "active_oxygen": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "appointment_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "cloud_cycle_jiepai_time2": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "customize_machine_cycle": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "detergent_density_global": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "detergent_global": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "dryer": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "error_code": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "expert_step": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "flocks_remind_period": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "flocks_wash_count": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "fresh_air_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "progress": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "remain_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "remote_control_flag": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "running_status": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "softener_density_global": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "softener_global": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "wash_time_value": {
+     "device_class": "SensorDeviceClass.DURATION"
+    }
+   },
+   "SWITCH": {
+    "control_status": {
+     "rationale": [
+      "pause",
+      "start"
+     ]
+    },
+    "cycle_memory": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "eye_wash": {
+     "device_class": "SwitchDeviceClass.SWITCH",
+     "rationale": [
+      "0",
+      "1"
+     ]
+    },
+    "flocks_switcher": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "microbubble": {
+     "device_class": "SwitchDeviceClass.SWITCH",
+     "rationale": [
+      "0",
+      "1"
+     ]
+    },
+    "power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "ultraviolet_lamp": {
+     "device_class": "SwitchDeviceClass.SWITCH",
+     "rationale": [
+      "0",
+      "1"
+     ]
+    },
+    "wind_dispel": {
+     "device_class": "SwitchDeviceClass.SWITCH",
+     "rationale": [
+      "0",
+      "1"
+     ]
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xDC": {
+  "centralized": [],
+  "entities": {
+   "BINARY_SENSOR": {
+    "door_warn": {
+     "device_class": "BinarySensorDeviceClass.OPENING"
+    }
+   },
+   "SELECT": {
+    "forget_no_worry_time": {
+     "options": {
+      "2": {
+       "forget_no_worry_time": 2
+      },
+      "4": {
+       "forget_no_worry_time": 4
+      },
+      "6": {
+       "forget_no_worry_time": 6
+      },
+      "8": {
+       "forget_no_worry_time": 8
+      },
+      "off": {
+       "forget_no_worry_time": "off"
+      }
+     }
+    },
+    "intensity": {
+     "options": {
+      "10": {
+       "intensity": "2"
+      },
+      "20": {
+       "intensity": "3"
+      },
+      "30": {
+       "intensity": "4"
+      },
+      "40": {
+       "intensity": "5"
+      },
+      "off": {
+       "intensity": "1"
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "appointment_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "dry_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "error_code": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "progress": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "remain_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "running_status": {
+     "device_class": "SensorDeviceClass.ENUM"
+    }
+   },
+   "SWITCH": {
+    "ai_switch": {
+     "device_class": "SwitchDeviceClass.SWITCH",
+     "rationale": [
+      0,
+      1
+     ]
+    },
+    "control_status": {
+     "rationale": [
+      "pause",
+      "start"
+     ]
+    },
+    "light": {
+     "device_class": "SwitchDeviceClass.SWITCH",
+     "rationale": [
+      0,
+      1
+     ]
+    },
+    "power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "prevent_wrinkle_switch": {
+     "device_class": "SwitchDeviceClass.SWITCH",
+     "rationale": [
+      0,
+      1
+     ]
+    },
+    "sterilize": {
+     "device_class": "SwitchDeviceClass.SWITCH",
+     "rationale": [
+      0,
+      1
+     ]
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xE1": {
+  "centralized": [],
+  "entities": {
+   "BINARY_SENSOR": {
+    "air_status": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "bright_lack": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "diy_flag": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "diy_main_wash": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "diy_piao_wash": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "diy_times": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "doorswitch": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "softwater_lack": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "wash_stage": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "water_lack": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    }
+   },
+   "SELECT": {
+    "air_set_hour": {
+     "options": {
+      "12": {
+       "air_set_hour": "12"
+      },
+      "24": {
+       "air_set_hour": "24"
+      },
+      "36": {
+       "air_set_hour": "36"
+      },
+      "48": {
+       "air_set_hour": "48"
+      },
+      "60": {
+       "air_set_hour": "60"
+      },
+      "72": {
+       "air_set_hour": "72"
+      }
+     }
+    },
+    "airswitch": {
+     "options": {
+      "cancel": {
+       "airswitch": 0
+      },
+      "running": {
+       "airswitch": 2
+      },
+      "waiting": {
+       "airswitch": 1
+      }
+     }
+    },
+    "dry_step_switch": {
+     "options": {
+      "cancel": {
+       "dry_step_switch": 0
+      },
+      "running": {
+       "dry_step_switch": 2
+      },
+      "waiting": {
+       "dry_step_switch": 1
+      }
+     }
+    },
+    "dryswitch": {
+     "options": {
+      "cancel": {
+       "dryswitch": 0
+      },
+      "running": {
+       "dryswitch": 2
+      },
+      "waiting": {
+       "dryswitch": 1
+      }
+     }
+    },
+    "wash_mode": {
+     "options": {
+      "90min_wash": {
+       "mode": "90min_wash",
+       "work_status": "work"
+      },
+      "auto_wash": {
+       "mode": "auto_wash",
+       "work_status": "work"
+      },
+      "eco_wash": {
+       "mode": "eco_wash",
+       "work_status": "work"
+      },
+      "fast_wash": {
+       "mode": "fast_wash",
+       "work_status": "work"
+      },
+      "fruit_wash": {
+       "mode": "fruit_wash",
+       "work_status": "work"
+      },
+      "germ": {
+       "mode": "germ",
+       "work_status": "work"
+      },
+      "glass_wash": {
+       "mode": "glass_wash",
+       "work_status": "work"
+      },
+      "hour_wash": {
+       "mode": "hour_wash",
+       "work_status": "work"
+      },
+      "quietnight_wash": {
+       "mode": "quietnight_wash",
+       "work_status": "work"
+      },
+      "self_clean": {
+       "mode": "self_clean",
+       "work_status": "work"
+      },
+      "soak_wash": {
+       "mode": "soak_wash",
+       "work_status": "work"
+      },
+      "standard_wash": {
+       "mode": "standard_wash",
+       "work_status": "work"
+      },
+      "strong_wash": {
+       "mode": "strong_wash",
+       "work_status": "work"
+      }
+     }
+    },
+    "work_status": {
+     "options": {
+      "cancel": {
+       "work_status": "cancel"
+      },
+      "pause": {
+       "operator": "pause"
+      },
+      "power_off": {
+       "work_status": "power_off"
+      },
+      "power_on": {
+       "work_status": "power_on"
+      },
+      "resume": {
+       "operator": "start"
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "air_left_hour": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "bright": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "left_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "softwater": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    }
+   },
+   "SWITCH": {
+    "uvswitch": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "waterswitch": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xE2": {
+  "centralized": [],
+  "entities": {
+   "BINARY_SENSOR": {
+    "communication_error": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "door_status": {
+     "device_class": "BinarySensorDeviceClass.DOOR"
+    },
+    "ele_exception": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "elec_warning": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "limit_error": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "sensor_error": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    }
+   },
+   "CLIMATE": {
+    "water_heater": {
+     "current_temperature": "cur_temperature",
+     "hvac_modes": {
+      "heat": {
+       "power": "on"
+      },
+      "off": {
+       "power": "off"
+      }
+     },
+     "max_temp": 80,
+     "min_temp": 30,
+     "power": "power",
+     "target_temperature": "temperature"
+    }
+   },
+   "SENSOR": {
+    "bottom_temp": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "cur_rate": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "cur_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "discharge_left_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "discharge_status": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "end_time_hour": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "end_time_minute": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "error_code": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "flow": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "heat_water_level": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "in_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "mg_remain": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "morning_night_bash": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "passwater_highbyte": {
+     "device_class": "SensorDeviceClass.WATER"
+    },
+    "passwater_lowbyte": {
+     "device_class": "SensorDeviceClass.WATER"
+    },
+    "rate": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "screen_light": {
+     "device_class": "SensorDeviceClass.ILLUMINANCE"
+    },
+    "sterilize_cycle_index": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "sterilize_left_days": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "tds_value": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "top_temp": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "uv_sterilize_minute": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "uv_sterilize_second": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "wash_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "water_system": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "waterday_highbyte": {
+     "device_class": "SensorDeviceClass.WATER"
+    },
+    "waterday_lowbyte": {
+     "device_class": "SensorDeviceClass.WATER"
+    }
+   },
+   "SWITCH": {
+    "auto_off": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "memory": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "protect": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "safe": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "sleep": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "sterilization": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "ti_protect": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "water_flow": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xE3": {
+  "centralized": [],
+  "entities": {
+   "CLIMATE": {
+    "water_heater": {
+     "current_temperature": "out_water_tem",
+     "hvac_modes": {
+      "heat": {
+       "mode": "shower",
+       "power": "on"
+      },
+      "off": {
+       "power": "off"
+      }
+     },
+     "max_temp": 60,
+     "min_temp": 20,
+     "power": "power",
+     "target_temperature": "temperature"
+    }
+   },
+   "SELECT": {
+    "capacity": {
+     "options": {
+      "large": {
+       "capacity": 3
+      },
+      "medium": {
+       "capacity": 2
+      },
+      "small": {
+       "capacity": 1
+      }
+     }
+    },
+    "mode": {
+     "options": {
+      "adult": {
+       "mode": "adult"
+      },
+      "baby": {
+       "mode": "baby"
+      },
+      "bath": {
+       "mode": "bath"
+      },
+      "eco": {
+       "mode": "eco"
+      },
+      "high_temperature": {
+       "mode": "high_temperature"
+      },
+      "intelligence": {
+       "mode": "intelligence"
+      },
+      "kitchen": {
+       "mode": "kitchen"
+      },
+      "mixed": {
+       "mode": "mixed"
+      },
+      "old": {
+       "mode": "old"
+      },
+      "shower": {
+       "mode": "shower"
+      },
+      "thalposis": {
+       "mode": "thalposis"
+      },
+      "unfreeze": {
+       "mode": "unfreeze"
+      },
+      "wash_bowl": {
+       "mode": "wash_bowl"
+      }
+     }
+    },
+    "power_level": {
+     "options": {
+      "high": {
+       "power_level": 2
+      },
+      "low": {
+       "power_level": 0
+      },
+      "max": {
+       "power_level": 3
+      },
+      "medium": {
+       "power_level": 1
+      }
+     }
+    },
+    "type_machine": {
+     "options": {
+      "deluxe": {
+       "type_machine": 22
+      },
+      "premium": {
+       "type_machine": 21
+      },
+      "standard": {
+       "type_machine": 20
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "bath_out_volume": {
+     "device_class": "SensorDeviceClass.VOLUME"
+    },
+    "bathtub_water_level": {
+     "device_class": "SensorDeviceClass.VOLUME"
+    },
+    "change_litre": {
+     "device_class": "SensorDeviceClass.VOLUME"
+    },
+    "error_code": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "gas_lift_percent": {
+     "device_class": "SensorDeviceClass.POWER_FACTOR"
+    },
+    "in_water_tem": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "out_water_tem": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "person_tem_one": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "person_tem_three": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "person_tem_two": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "return_water_tem": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "water_volume": {
+     "device_class": "SensorDeviceClass.VOLUME"
+    },
+    "zero_cold_tem": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    }
+   },
+   "SWITCH": {
+    "bathtub": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "bubble": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "change_litre_switch": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "cold_water": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "cold_water_ai": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "cold_water_dot": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "cold_water_master": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "cold_water_pressure": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "lamp_control1_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "lamp_control2_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "lamp_control3_power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "person_mode_one": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "person_mode_three": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "person_mode_two": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "safe": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xE6": {
+  "centralized": [],
+  "entities": {
+   "BINARY_SENSOR": {
+    "bathing_work": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "heating_work": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    }
+   },
+   "SENSOR": {
+    "bath_out_water_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "fan_output": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "fan_type": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "heat_exchanger": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "heat_out_water_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "ignitor_output": {
+     "device_class": "SensorDeviceClass.ENUM"
+    }
+   },
+   "SWITCH": {
+    "power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "summer_mode": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "winter_mode": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xE7": {
+  "centralized": [],
+  "entities": {
+   "SELECT": {
+    "fire_level": {
+     "options": {
+      "1200W": {
+       "fire_level": "5"
+      },
+      "120W": {
+       "fire_level": "1"
+      },
+      "1400W": {
+       "fire_level": "6"
+      },
+      "1600W": {
+       "fire_level": "7"
+      },
+      "1800W": {
+       "fire_level": "8"
+      },
+      "2200W": {
+       "fire_level": "9"
+      },
+      "300W": {
+       "fire_level": "2"
+      },
+      "500W": {
+       "fire_level": "3"
+      },
+      "800W": {
+       "fire_level": "4"
+      }
+     }
+    },
+    "work_status": {
+     "options": {
+      "keep_warm": {
+       "work_status": "3"
+      },
+      "order": {
+       "work_status": "2"
+      },
+      "pause": {
+       "work_status": "4"
+      },
+      "power_off": {
+       "work_status": "5"
+      },
+      "spare_time": {
+       "work_status": "6"
+      },
+      "standby": {
+       "work_status": "0"
+      },
+      "work": {
+       "work_status": "1"
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "time_running": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "time_surplus": {
+     "device_class": "SensorDeviceClass.DURATION"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xEA": {
+  "centralized": [],
+  "entities": {
+   "BINARY_SENSOR": {
+    "bottom_hot": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "flank_hot": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "top_hot": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    }
+   },
+   "SELECT": {
+    "mode": {
+     "options": {
+      "热饭": {
+       "mode": "heat_rice",
+       "work_status": "cooking"
+      },
+      "煮粥": {
+       "mode": "boil_congee",
+       "work_status": "cooking"
+      },
+      "煲汤": {
+       "mode": "cook_soup",
+       "work_status": "cooking"
+      },
+      "稀饭": {
+       "mode": "gruel",
+       "work_status": "cooking"
+      },
+      "精华饭": {
+       "mode": "essence_rice",
+       "work_status": "cooking"
+      },
+      "蒸煮": {
+       "mode": "stewing",
+       "work_status": "cooking"
+      }
+     }
+    },
+    "rice_type": {
+     "options": {
+      "东北大米": {
+       "rice_type": "northeast"
+      },
+      "五常大米": {
+       "rice_type": "five"
+      },
+      "无": {
+       "rice_type": "none"
+      },
+      "长粒米": {
+       "rice_type": "longrain"
+      },
+      "香米": {
+       "rice_type": "fragrant"
+      }
+     }
+    },
+    "work_status": {
+     "options": {
+      "保温": {
+       "work_status": "keep_warm"
+      },
+      "停止": {
+       "work_status": "cancel"
+      },
+      "烹饪": {
+       "work_status": "cooking"
+      },
+      "醒米": {
+       "work_status": "awakening_rice"
+      },
+      "预约": {
+       "work_status": "schedule"
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "bottom_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "top_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "voltage": {
+     "device_class": "SensorDeviceClass.VOLTAGE"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xED": {
+  "centralized": [
+   "custom_temperature_1"
+  ],
+  "entities": {
+   "BINARY_SENSOR": {
+    "chlorine_sterilization_error": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "flowmeter_error": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "heat_status": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    },
+    "lack_water": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "leak_water": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "low_battery": {
+     "device_class": "BinarySensorDeviceClass.BATTERY"
+    },
+    "low_salt": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "maintenance_remind": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "micro_leak": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "no_salt": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "rtc_error": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "salt_level_sensor_error": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    },
+    "standby_status": {
+     "device_class": "BinarySensorDeviceClass.RUNNING"
+    }
+   },
+   "NUMBER": {
+    "custom_temperature_1": {
+     "command": {
+      "heat_start": 1
+     }
+    },
+    "keep_warm_time": {
+     "command": {
+      "keep_warm": "on"
+     }
+    }
+   },
+   "SELECT": {
+    "cur_quantify": {
+     "options": {
+      "large_amount": {
+       "cur_quantify": 23
+      },
+      "normal_amount": {
+       "cur_quantify": 22
+      },
+      "off_quantify": {
+       "cur_quantify": 0
+      },
+      "small_amount": {
+       "cur_quantify": 21
+      }
+     }
+    },
+    "heat_start": {
+     "options": {
+      "start": {
+       "heat_start": 1
+      },
+      "stop": {
+       "heat_start": 0
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "cool_target_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "current_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "flushing_days": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "hot_pot_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "input_temperature_Sensing": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "keep_warm_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "micro_leak_protection_value": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "pre_regeneration_days": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "regeneration_count": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "remind_maintenance_days": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "salt_alarm_threshold": {
+     "device_class": "SensorDeviceClass.WEIGHT"
+    },
+    "use_days": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "velocity": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "warm_left_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "water_consumption": {
+     "device_class": "SensorDeviceClass.VOLUME"
+    },
+    "water_consumption_average": {
+     "device_class": "SensorDeviceClass.VOLUME"
+    },
+    "water_consumption_ml": {
+     "device_class": "SensorDeviceClass.VOLUME"
+    },
+    "water_consumption_today": {
+     "device_class": "SensorDeviceClass.VOLUME"
+    }
+   },
+   "SWITCH": {
+    "cl_sterilization": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "cool": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "drainage": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "germicidal": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "heat": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "keep_warm": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "leak_water_protection": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "maintenance_reminder_switch": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "micro_leak_protection": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "regeneration": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "sleep": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "soften": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "wash": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    }
+   }
+  },
+  "profile": "default_water_purifier"
+ },
+ "T0xF1": {
+  "centralized": [
+   "power",
+   "work_mode",
+   "speed"
+  ],
+  "entities": {
+   "SELECT": {
+    "speed": {
+     "options": {
+      "0": {
+       "speed": "0"
+      },
+      "1": {
+       "speed": "1"
+      },
+      "2": {
+       "speed": "2"
+      },
+      "3": {
+       "speed": "3"
+      },
+      "4": {
+       "speed": "4"
+      },
+      "5": {
+       "speed": "5"
+      },
+      "6": {
+       "speed": "6"
+      },
+      "7": {
+       "speed": "7"
+      },
+      "8": {
+       "speed": "8"
+      }
+     }
+    },
+    "work_mode": {
+     "options": {
+      "0": {
+       "work_mode": "0"
+      },
+      "1": {
+       "work_mode": "1"
+      },
+      "10": {
+       "work_mode": "10"
+      },
+      "2": {
+       "work_mode": "2"
+      },
+      "3": {
+       "work_mode": "3"
+      },
+      "4": {
+       "work_mode": "4"
+      },
+      "5": {
+       "work_mode": "5"
+      },
+      "6": {
+       "work_mode": "6"
+      },
+      "7": {
+       "work_mode": "7"
+      },
+      "8": {
+       "work_mode": "8"
+      },
+      "9": {
+       "work_mode": "9"
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "appoint_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "cup_status": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "current_temp": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "current_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "error_code": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "lid_status": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "power_on_flag": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "response_type": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "set_keep_warm_temp": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "set_keep_warm_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "set_work_temp": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "set_work_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "step_status": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "work_stage": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "work_status": {
+     "device_class": "SensorDeviceClass.ENUM"
+    }
+   },
+   "SWITCH": {
+    "power": {
+     "device_class": "SwitchDeviceClass.SWITCH",
+     "rationale": [
+      "off",
+      "on"
+     ]
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xFA": {
+  "centralized": [
+   "power",
+   "gear",
+   "lr_shake_switch",
+   "ud_shake_switch",
+   "lr_angle",
+   "ud_angle",
+   "lr_diy_angle_down",
+   "lr_diy_angle_up",
+   "ud_diy_angle_down",
+   "ud_diy_angle_up",
+   "area1_time",
+   "area2_time",
+   "area1_gear",
+   "area2_gear"
+  ],
+  "entities": {
+   "FAN": {
+    "fan": {
+     "power": "power",
+     "preset_modes": {
+      "ai_smart": {
+       "mode": "ai_smart"
+      },
+      "baby": {
+       "mode": "baby"
+      },
+      "comfort": {
+       "mode": "comfort"
+      },
+      "double_area": {
+       "area1_gear": 1,
+       "area1_time": 3,
+       "area2_gear": 1,
+       "area2_time": 3,
+       "lr_shake_switch": "diy",
+       "mode": "double_area"
+      },
+      "natural": {
+       "mode": "natural"
+      },
+      "normal": {
+       "mode": "normal"
+      },
+      "self_selection": {
+       "mode": "self_selection"
+      },
+      "sleep": {
+       "mode": "sleep"
+      },
+      "sleeping_wind": {
+       "mode": "sleeping_wind"
+      },
+      "strong": {
+       "mode": "strong"
+      }
+     }
+    }
+   },
+   "SELECT": {
+    "lr_shake_switch": {
+     "options": {
+      "120": {
+       "lr_angle": "120",
+       "lr_shake_switch": "normal"
+      },
+      "30": {
+       "lr_angle": "30",
+       "lr_shake_switch": "normal"
+      },
+      "60": {
+       "lr_angle": "60",
+       "lr_shake_switch": "normal"
+      },
+      "off": {
+       "lr_shake_switch": "off"
+      }
+     }
+    },
+    "ud_shake_switch": {
+     "options": {
+      "default": {
+       "ud_shake_switch": "default"
+      },
+      "diy": {
+       "ud_shake_switch": "diy"
+      },
+      "normal": {
+       "ud_shake_switch": "normal"
+      },
+      "off": {
+       "ud_shake_switch": "off"
+      }
+     }
+    },
+    "voice": {
+     "options": {
+      "close_buzzer": {
+       "voice": "close_buzzer"
+      },
+      "mute": {
+       "voice": "mute"
+      },
+      "open_buzzer": {
+       "voice": "open_buzzer"
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "current_angle": {
+     "device_class": "SensorDeviceClass.WIND_DIRECTION"
+    },
+    "dust_life_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "filter_life_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "real_gear": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "temperature_feedback": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "ud_current_angle": {
+     "device_class": "SensorDeviceClass.WIND_DIRECTION"
+    }
+   },
+   "SWITCH": {
+    "anion": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "display_on_off": {
+     "device_class": "SwitchDeviceClass.SWITCH",
+     "rationale": [
+      "on",
+      "off"
+     ]
+    },
+    "temp_wind_switch": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    }
+   }
+  },
+  "profile": "56011CH9"
+ },
+ "T0xFB": {
+  "centralized": [],
+  "entities": {
+   "CLIMATE": {
+    "electric_heater": {
+     "current_temperature": "cur_temperature",
+     "hvac_modes": {
+      "heat": {
+       "power": "on"
+      },
+      "off": {
+       "power": "off"
+      }
+     },
+     "max_temp": 35,
+     "min_temp": 5,
+     "power": "power",
+     "target_temperature": "temperature"
+    }
+   },
+   "SELECT": {
+    "gear": {
+     "options": {
+      "high": {
+       "gear": 3
+      },
+      "low": {
+       "gear": 1
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "power_statistics": {
+     "device_class": "SensorDeviceClass.POWER"
+    }
+   },
+   "SWITCH": {
+    "screen_close": {
+     "device_class": "SwitchDeviceClass.SWITCH",
+     "rationale": [
+      "on",
+      "off"
+     ]
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xFC": {
+  "centralized": [],
+  "entities": {
+   "SELECT": {
+    "bias_gear": {
+     "options": {
+      "室内对话场景": {
+       "bias_gear": -10,
+       "mode": "auto",
+       "sub_mode": "denoise"
+      },
+      "瑜伽静修场景": {
+       "bias_gear": -20,
+       "mode": "auto",
+       "sub_mode": "denoise"
+      }
+     }
+    },
+    "bright": {
+     "options": {
+      "全亮": {
+       "bright": 0
+      },
+      "半亮": {
+       "bright": 6
+      },
+      "熄灭": {
+       "bright": 7
+      }
+     }
+    },
+    "gear": {
+     "options": {
+      "high": {
+       "wind_speed": 3
+      },
+      "low": {
+       "wind_speed": 1
+      },
+      "medium": {
+       "wind_speed": 2
+      }
+     }
+    },
+    "humidity": {
+     "options": {
+      "40%": {
+       "humidity": 40
+      },
+      "50%": {
+       "humidity": 50
+      },
+      "60%": {
+       "humidity": 60
+      },
+      "70%": {
+       "humidity": 70
+      }
+     }
+    },
+    "mode": {
+     "options": {
+      "auto": {
+       "mode": "auto"
+      },
+      "constant_humidity": {
+       "mode": "constant_humidity"
+      },
+      "fast": {
+       "mode": "fast"
+      },
+      "manual": {
+       "mode": "manual"
+      },
+      "sleep": {
+       "mode": "sleep"
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "hcho": {
+     "device_class": "SensorDeviceClass.VOLATILE_ORGANIC_COMPOUNDS"
+    },
+    "humidify_feedback": {
+     "device_class": "SensorDeviceClass.HUMIDITY"
+    },
+    "pm1": {
+     "device_class": "SensorDeviceClass.PM1"
+    },
+    "pm10": {
+     "device_class": "SensorDeviceClass.PM10"
+    },
+    "pm25": {
+     "device_class": "SensorDeviceClass.PM25"
+    },
+    "temperature_feedback": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    }
+   },
+   "SWITCH": {
+    "anion": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "buzzer": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "waterions": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    }
+   }
+  },
+  "profile": "default"
+ },
+ "T0xFD": {
+  "centralized": [
+   "power",
+   "disinfect_on_off",
+   "netIons_on_off",
+   "airDry_on_off",
+   "wind_gear",
+   "wind_speed",
+   "light_color",
+   "bright_led",
+   "humidity_mode",
+   "tank_status",
+   "humidity",
+   "cur_humidity"
+  ],
+  "entities": {
+   "BINARY_SENSOR": {
+    "add_water_flag": {
+     "device_class": "BinarySensorDeviceClass.PROBLEM"
+    }
+   },
+   "HUMIDIFIER": {
+    "humidifier": {
+     "device_class": "HumidifierDeviceClass.HUMIDIFIER",
+     "power": "power"
+    }
+   },
+   "SELECT": {
+    "bright_led": {
+     "options": {
+      "dark": {
+       "bright_led": "dark"
+      },
+      "exit": {
+       "bright_led": "exit"
+      },
+      "light": {
+       "bright_led": "light"
+      }
+     }
+    },
+    "humidity_mode": {
+     "options": {
+      "manual": {
+       "humidity_mode": "manual"
+      },
+      "moist_skin": {
+       "humidity_mode": "moist_skin"
+      },
+      "sleep": {
+       "humidity_mode": "sleep"
+      }
+     }
+    },
+    "light_color": {
+     "options": {
+      "off": {
+       "light_color": "off"
+      },
+      "warm": {
+       "light_color": "warm"
+      }
+     }
+    },
+    "wind_gear": {
+     "options": {
+      "auto": {
+       "wind_gear": "auto"
+      },
+      "high": {
+       "wind_gear": "high"
+      },
+      "invalid": {
+       "wind_gear": "invalid"
+      },
+      "low": {
+       "wind_gear": "low"
+      },
+      "medium": {
+       "wind_gear": "medium"
+      }
+     }
+    },
+    "wind_speed": {
+     "options": {
+      "auto": {
+       "wind_speed": "auto"
+      },
+      "high": {
+       "wind_speed": "high"
+      },
+      "invalid": {
+       "wind_speed": "invalid"
+      },
+      "low": {
+       "wind_speed": "low"
+      },
+      "medium": {
+       "wind_speed": "medium"
+      }
+     }
+    }
+   },
+   "SENSOR": {
+    "air_dry_left_time": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "cur_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "error_code": {
+     "device_class": "SensorDeviceClass.ENUM"
+    },
+    "running_percent": {
+     "device_class": "SensorDeviceClass.POWER_FACTOR"
+    },
+    "sensor_battery": {
+     "device_class": "SensorDeviceClass.BATTERY"
+    },
+    "sensor_humidify": {
+     "device_class": "SensorDeviceClass.HUMIDITY"
+    },
+    "sensor_temperature": {
+     "device_class": "SensorDeviceClass.TEMPERATURE"
+    },
+    "tank_status": {
+     "device_class": "SensorDeviceClass.BATTERY"
+    },
+    "time_off": {
+     "device_class": "SensorDeviceClass.DURATION"
+    },
+    "time_on": {
+     "device_class": "SensorDeviceClass.DURATION"
+    }
+   },
+   "SWITCH": {
+    "airDry_on_off": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "buzzer": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "netIons_on_off": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "power": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "power_off_timer": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    },
+    "power_on_timer": {
+     "device_class": "SwitchDeviceClass.SWITCH"
+    }
+   }
+  },
+  "profile": "default"
+ }
+}

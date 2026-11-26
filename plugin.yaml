@@ -1,0 +1,53 @@
+name: midea
+version: 0.1.0
+manifest_version: 2
+api_version: 1
+description: "Control Midea (美的美居 / MSmartHome) appliances through the Midea cloud API: list devices, read live status, send control commands. Vendors the Apache-2.0 engine from sususweet/midea_auto_cloud."
+author: Hermes Agent
+license: Apache-2.0
+homepage: https://github.com/sususweet/midea_auto_cloud
+tags: [midea, smart-home, cloud, iot, appliance]
+provides_tools:
+  - midea_list_devices
+  - midea_get_status
+  - midea_control
+provides_hooks:
+  - on_session_end
+config_schema:
+  server:
+    type: str
+    default: "美的美居"
+    description: "Midea cloud account type: 美的美居 or MSmartHome."
+    required: false
+  allow_devices:
+    type: list
+    default: []
+    description: "Appliance codes allowed to be read and controlled. Empty = every device read-only."
+    required: false
+  temp_min:
+    type: float
+    default: 16.0
+    description: "Clamp floor for temperatures sent to a device (°C)."
+    required: false
+  temp_max:
+    type: float
+    default: 30.0
+    description: "Clamp ceiling for temperatures sent to a device (°C)."
+    required: false
+  session_ttl_hours:
+    type: float
+    default: 20.0
+    description: "How long a cached login token is trusted, in hours. The Midea cloud expires tokens after ~24h, so keep this under 24; values are clamped to 0.5-24."
+    required: false
+requires_env:
+  - name: MIDEA_ACCOUNT
+    description: "美的美居 / MSmartHome login account (phone or e-mail)."
+  - name: MIDEA_PASSWORD
+    description: "Password for that account."
+python_dependencies:
+  - "aiohttp>=3.10,<4"
+  - "aiofiles>=23.0,<26"
+  - "pycryptodome>=3.20,<5"
+  - "ifaddr>=0.2,<1"
+  - "requests>=2.31,<3"
+  - "lupa>=2.0,<3"
